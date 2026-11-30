@@ -24,6 +24,7 @@ import { ProtectedRoute } from './ProtectedRoute';
 import { Avatar } from './Avatar';
 import { GeminiDrawer } from './GeminiDrawer';
 import { cn } from '@/lib/utils';
+import { GEMINI_ENABLED } from '@/lib/features';
 
 const NAV_ITEMS = [
   { href: '/', label: 'Dashboard', icon: LayoutDashboard },
@@ -270,44 +271,50 @@ function AuthenticatedShell({ children }: { children: React.ReactNode }) {
             )}
           </div>
 
-          <div className="flex items-center gap-2.5 shrink-0">
-            <button
-              type="button"
-              onClick={toggleDrawer}
-              className="inline-flex items-center gap-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white px-3.5 py-1.5 text-xs font-semibold transition shadow-xs"
-            >
-              <Sparkles className="h-3.5 w-3.5 text-emerald-400" />
-              <span className="hidden sm:inline">Gemini AI Assistant</span>
-              <span className="sm:hidden">Gemini</span>
-              {contextPayload.label && (
-                <span className="hidden md:inline-block max-w-[140px] truncate text-[10px] font-medium px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300">
-                  {contextPayload.label}
-                </span>
-              )}
-            </button>
-          </div>
+          {GEMINI_ENABLED && (
+            <div className="flex items-center gap-2.5 shrink-0">
+              <button
+                type="button"
+                onClick={toggleDrawer}
+                className="inline-flex items-center gap-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white px-3.5 py-1.5 text-xs font-semibold transition shadow-xs"
+              >
+                <Sparkles className="h-3.5 w-3.5 text-emerald-400" />
+                <span className="hidden sm:inline">Gemini AI Assistant</span>
+                <span className="sm:hidden">Gemini</span>
+                {contextPayload.label && (
+                  <span className="hidden md:inline-block max-w-[140px] truncate text-[10px] font-medium px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300">
+                    {contextPayload.label}
+                  </span>
+                )}
+              </button>
+            </div>
+          )}
         </header>
 
         {/* Active Page Canvas */}
-        <main className="flex-1 p-4 sm:p-6 lg:p-8 max-w-[1600px] w-full mx-auto pb-24">
+        <main className="flex-1 p-4 sm:p-6 lg:p-8 max-w-[1600px] w-full mx-auto pb-16">
           {children}
         </main>
       </div>
 
       {/* Persistent Bottom-Right Gemini AI Floating Toggle Button */}
-      <button
-        type="button"
-        onClick={toggleDrawer}
-        className="fixed bottom-5 right-5 z-30 hidden sm:inline-flex items-center gap-2.5 rounded-full bg-gradient-to-r from-[#0B162C] to-[#0D5C54] hover:from-[#132548] hover:to-[#0F766E] text-white pl-4 pr-5 py-3 text-sm font-semibold shadow-xl shadow-slate-900/25 border border-emerald-400/30 transition hover:scale-[1.02]"
-      >
-        <span className="h-7 w-7 rounded-full bg-emerald-500/25 flex items-center justify-center">
-          <Sparkles className="h-4 w-4 text-emerald-300" />
-        </span>
-        <span>Ask Gemini AI</span>
-      </button>
+      {GEMINI_ENABLED && (
+        <>
+          <button
+            type="button"
+            onClick={toggleDrawer}
+            className="fixed bottom-5 right-5 z-30 hidden sm:inline-flex items-center gap-2.5 rounded-full bg-gradient-to-r from-[#0B162C] to-[#0D5C54] hover:from-[#132548] hover:to-[#0F766E] text-white pl-4 pr-5 py-3 text-sm font-semibold shadow-xl shadow-slate-900/25 border border-emerald-400/30 transition hover:scale-[1.02]"
+          >
+            <span className="h-7 w-7 rounded-full bg-emerald-500/25 flex items-center justify-center">
+              <Sparkles className="h-4 w-4 text-emerald-300" />
+            </span>
+            <span>Ask Gemini AI</span>
+          </button>
 
-      {/* Global Slide-Over Gemini Drawer */}
-      <GeminiDrawer />
+          {/* Global Slide-Over Gemini Drawer */}
+          <GeminiDrawer />
+        </>
+      )}
     </div>
   );
 }

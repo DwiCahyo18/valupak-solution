@@ -35,6 +35,7 @@ import {
   getOpportunityBadgeClasses,
   getStatusBadgeClasses,
 } from '@/lib/utils';
+import { GEMINI_ENABLED } from '@/lib/features';
 
 interface AccountDetailDrawerProps {
   accountId: string | null;
@@ -192,14 +193,18 @@ export function AccountDetailDrawer({ accountId, onClose }: AccountDetailDrawerP
 
           {/* Primary Actions Row */}
           <div className="mt-4 flex flex-wrap items-center justify-between gap-2.5">
-            <button
-              type="button"
-              onClick={() => askAboutAccount(account)}
-              className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white px-4 py-2 text-xs font-semibold shadow-sm transition"
-            >
-              <Sparkles className="h-4 w-4" />
-              Ask Gemini about this account
-            </button>
+            {GEMINI_ENABLED ? (
+              <button
+                type="button"
+                onClick={() => askAboutAccount(account)}
+                className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white px-4 py-2 text-xs font-semibold shadow-sm transition"
+              >
+                <Sparkles className="h-4 w-4" />
+                Ask Gemini about this account
+              </button>
+            ) : (
+              <div />
+            )}
 
             <div className="flex items-center gap-2">
               <button

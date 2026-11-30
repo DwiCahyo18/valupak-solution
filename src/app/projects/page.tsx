@@ -31,6 +31,7 @@ import {
   SolutionProject,
 } from '@/types';
 import { formatDateTime } from '@/lib/utils';
+import { GEMINI_ENABLED } from '@/lib/features';
 
 const STAGE_BADGE: Record<ProjectStage, string> = {
   Discovery: 'bg-slate-100 text-slate-700 border-slate-200',
@@ -338,16 +339,18 @@ function ProjectsContentInner() {
                       <Avatar name={proj.owner} size="xs" />
                       <span className="text-xs font-medium text-slate-700">{proj.owner}</span>
                     </div>
-                    <button
-                      type="button"
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        askAboutProject(proj);
-                      }}
-                      className="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-700 hover:text-emerald-800"
-                    >
-                      <Sparkles className="h-3.5 w-3.5" /> Ask Gemini
-                    </button>
+                    {GEMINI_ENABLED && (
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          askAboutProject(proj);
+                        }}
+                        className="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-700 hover:text-emerald-800"
+                      >
+                        <Sparkles className="h-3.5 w-3.5" /> Ask Gemini
+                      </button>
+                    )}
                   </div>
                 </div>
               </div>
@@ -489,13 +492,15 @@ function ProjectsContentInner() {
                 </div>
 
                 <div className="flex items-center gap-2">
-                  <button
-                    type="button"
-                    onClick={() => askAboutProject(selectedProject)}
-                    className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white px-3.5 py-2 text-xs font-semibold transition"
-                  >
-                    <Sparkles className="h-3.5 w-3.5" /> Ask Gemini
-                  </button>
+                  {GEMINI_ENABLED && (
+                    <button
+                      type="button"
+                      onClick={() => askAboutProject(selectedProject)}
+                      className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white px-3.5 py-2 text-xs font-semibold transition"
+                    >
+                      <Sparkles className="h-3.5 w-3.5" /> Ask Gemini
+                    </button>
+                  )}
                   {isAdmin && (
                     <button
                       type="button"

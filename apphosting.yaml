@@ -46,17 +46,3 @@ env:
     availability:
       - BUILD
       - RUNTIME
-
-  # Server-side Gemini model name
-  - variable: GEMINI_MODEL
-    value: gemini-flash-latest
-    availability:
-      - RUNTIME
-
-  # Server-side Gemini API Key stored securely in Google Cloud Secret Manager
-  # Create this secret via Firebase Console or:
-  #   npx firebase-tools apphosting:secrets:set GEMINI_API_KEY
-  - variable: GEMINI_API_KEY
-    secret: GEMINI_API_KEY
-    availability:
-      - RUNTIME

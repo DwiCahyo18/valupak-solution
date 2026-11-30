@@ -37,6 +37,7 @@ import {
   getOpportunityBadgeClasses,
   getStatusBadgeClasses,
 } from '@/lib/utils';
+import { GEMINI_ENABLED } from '@/lib/features';
 
 const STAGE_COLORS: Record<string, string> = {
   Prospect: '#94A3B8',
@@ -141,14 +142,23 @@ function DashboardContent() {
             Open Target Directory
             <ArrowRight className="h-3.5 w-3.5" />
           </Link>
-          <button
-            type="button"
-            onClick={openDrawer}
+          <Link
+            href="/materials"
             className="inline-flex items-center gap-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-2 text-xs font-semibold shadow-xs transition"
           >
-            <Sparkles className="h-3.5 w-3.5" />
-            Launch Gemini Strategist
-          </button>
+            Packaging Data Repository
+            <ArrowRight className="h-3.5 w-3.5" />
+          </Link>
+          {GEMINI_ENABLED && (
+            <button
+              type="button"
+              onClick={openDrawer}
+              className="inline-flex items-center gap-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white px-4 py-2 text-xs font-semibold shadow-xs transition"
+            >
+              <Sparkles className="h-3.5 w-3.5 text-emerald-400" />
+              Launch Gemini Strategist
+            </button>
+          )}
         </div>
       </div>
 
@@ -469,17 +479,19 @@ function DashboardContent() {
                     <span className="text-slate-600 font-semibold">{acc.assignedPIC}</span>
                   </div>
                 </div>
-                <button
-                  type="button"
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    askAboutAccount(acc, 'Draft Procurement Outreach Email');
-                  }}
-                  title="Draft outreach with Gemini"
-                  className="p-2 rounded-lg text-slate-400 hover:text-emerald-700 hover:bg-emerald-50 transition shrink-0"
-                >
-                  <Sparkles className="h-4 w-4" />
-                </button>
+                {GEMINI_ENABLED && (
+                  <button
+                    type="button"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      askAboutAccount(acc, 'Draft Procurement Outreach Email');
+                    }}
+                    title="Draft outreach with Gemini"
+                    className="p-2 rounded-lg text-slate-400 hover:text-emerald-700 hover:bg-emerald-50 transition shrink-0"
+                  >
+                    <Sparkles className="h-4 w-4" />
+                  </button>
+                )}
               </div>
             ))}
             {upcomingNextSteps.length === 0 && (

@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import benchmarksData from '@/data/technicalBenchmarks.json';
 import { useGemini } from '@/context/GeminiContext';
+import { GEMINI_ENABLED } from '@/lib/features';
 
 export type BenchmarkTab =
   | 'unilever'
@@ -111,7 +112,7 @@ export function BenchmarksExplorer({
         </div>
 
         <div className="flex items-center gap-2 shrink-0">
-          {!compact && (
+          {!compact && GEMINI_ENABLED && (
             <button
               type="button"
               onClick={openDrawer}

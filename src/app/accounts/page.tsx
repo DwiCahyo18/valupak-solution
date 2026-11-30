@@ -31,6 +31,7 @@ import {
   getOpportunityBadgeClasses,
   getStatusBadgeClasses,
 } from '@/lib/utils';
+import { GEMINI_ENABLED } from '@/lib/features';
 
 function AccountsDirectoryInner() {
   const searchParams = useSearchParams();
@@ -317,7 +318,7 @@ function AccountsDirectoryInner() {
                   <th className="px-4 py-3.5">PIC</th>
                   <th className="px-4 py-3.5 min-w-[220px]">Packaging Opportunity</th>
                   <th className="px-4 py-3.5 min-w-[210px]">Next Step</th>
-                  <th className="px-4 py-3.5 text-right">AI</th>
+                  {GEMINI_ENABLED && <th className="px-4 py-3.5 text-right">AI</th>}
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-100 text-xs">
@@ -384,19 +385,21 @@ function AccountsDirectoryInner() {
                         <span className="text-slate-400 italic">No step logged</span>
                       )}
                     </td>
-                    <td className="px-4 py-3.5 text-right whitespace-nowrap">
-                      <button
-                        type="button"
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          askAboutAccount(acc);
-                        }}
-                        title={`Ask Gemini about ${acc.companyName}`}
-                        className="p-2 rounded-lg text-slate-400 hover:text-emerald-700 hover:bg-emerald-100/70 transition"
-                      >
-                        <Sparkles className="h-4 w-4" />
-                      </button>
-                    </td>
+                    {GEMINI_ENABLED && (
+                      <td className="px-4 py-3.5 text-right whitespace-nowrap">
+                        <button
+                          type="button"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            askAboutAccount(acc);
+                          }}
+                          title={`Ask Gemini about ${acc.companyName}`}
+                          className="p-2 rounded-lg text-slate-400 hover:text-emerald-700 hover:bg-emerald-100/70 transition"
+                        >
+                          <Sparkles className="h-4 w-4" />
+                        </button>
+                      </td>
+                    )}
                   </tr>
                 ))}
               </tbody>
@@ -478,16 +481,18 @@ function AccountsDirectoryInner() {
                             {acc.assignedPIC}
                           </span>
                         </div>
-                        <button
-                          type="button"
-                          onClick={(e) => {
-                            e.stopPropagation();
-                            askAboutAccount(acc);
-                          }}
-                          className="inline-flex items-center gap-1 text-[10px] font-semibold text-emerald-700 hover:text-emerald-800"
-                        >
-                          <Sparkles className="h-3 w-3" /> Gemini
-                        </button>
+                        {GEMINI_ENABLED && (
+                          <button
+                            type="button"
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              askAboutAccount(acc);
+                            }}
+                            className="inline-flex items-center gap-1 text-[10px] font-semibold text-emerald-700 hover:text-emerald-800"
+                          >
+                            <Sparkles className="h-3 w-3" /> Gemini
+                          </button>
+                        )}
                       </div>
                     </div>
                   ))}
