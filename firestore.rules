@@ -1,0 +1,70 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null && request.auth.token.email != null;
+    }
+
+    function userDocPath() {
+      return /databases/$(database)/documents/authorized_users/$(request.auth.token.email.lower());
+    }
+
+    function userDoc() {
+      return get(userDocPath());
+    }
+
+    function isAuthorized() {
+      return isSignedIn()
+        && exists(userDocPath())
+        && userDoc().data.active == true;
+    }
+
+    function isAdmin() {
+      return isAuthorized()
+        && userDoc().data.role == 'admin';
+    }
+
+    // Multi-User Whitelist Collection (Document ID = lowercase email)
+    match /authorized_users/{email} {
+      allow read: if (isSignedIn() && request.auth.token.email.lower() == email) || isAdmin();
+      allow create, delete: if isAdmin();
+      allow update: if isAdmin()
+        || (
+          isAuthorized()
+          && request.auth.token.email.lower() == email
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['lastLoginAt'])
+        );
+    }
+
+    // Target Accounts CRM Directory
+    match /accounts/{docId} {
+      allow read, create, update: if isAuthorized();
+      allow delete: if isAdmin();
+    }
+
+    // Packaging & Business Solution Projects
+    match /projects/{docId} {
+      allow read, create, update: if isAuthorized();
+      allow delete: if isAdmin();
+    }
+
+    // Presentations & Flyers Library Metadata
+    match /materials/{docId} {
+      allow read, create, update: if isAuthorized();
+      allow delete: if isAdmin();
+    }
+
+    // Activity & Audit Logs
+    match /activity_logs/{docId} {
+      allow read, create, update: if isAuthorized();
+      allow delete: if isAdmin();
+    }
+
+    // Default deny all other paths
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

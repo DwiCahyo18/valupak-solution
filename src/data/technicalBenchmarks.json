@@ -1,0 +1,660 @@
+{
+  "unilever": [
+    {
+      "division": "Home Care",
+      "brand": "Rinso",
+      "category": "Powder Detergent",
+      "skus": "195 g, 770 g, 800 g, 1.8 kg, 3 kg",
+      "format": "Pillow Polybag, Side-Gusseted Bag (for bulk 1.8 kg & 3 kg)",
+      "primaryMaterial": "PE Mono-film / LLDPE co-ex film",
+      "secondaryPackaging": "Corrugated Master Shipper (RSC)",
+      "opportunity": "Downgauge micron thickness (safety over-gauge reduction); Optimize sealing jaw width & cut-length to save rollstock yield; Transition multi-layer structures into 100% recyclable Mono-PE"
+    },
+    {
+      "division": "Home Care",
+      "brand": "Rinso",
+      "category": "Liquid Detergent (Sachet & Pouch)",
+      "skus": "20 ml (strip sachet), 565 ml, 650 ml, 700 ml, 1.5 L (refill)",
+      "format": "Multi-lane Form-Fill-Seal Strip Sachets, Stand-up Refill Pouches (SUP)",
+      "primaryMaterial": "PET / LLDPE, PET / BOPA (Nylon) / PE",
+      "secondaryPackaging": "Outer poly-bundle or Corrugated Shipper Box",
+      "opportunity": "Eliminate expensive BOPA (Nylon) layer via high-modulus linear PE resins; Downgauge pouch film thickness by 3–5 µm without sacrificing drop integrity; Standardize bottom gusset geometries to maximize pallet packing yield"
+    },
+    {
+      "division": "Home Care",
+      "brand": "Rinso",
+      "category": "Liquid Detergent (Rigid Bottle)",
+      "skus": "750 ml, 1 L",
+      "format": "Blow-Molded Bottle with dosing cap / handle",
+      "primaryMaterial": "High-Density Polyethylene (HDPE), PP Closure",
+      "secondaryPackaging": "Corrugated Partition Shipper Carton",
+      "opportunity": "Parison programming to optimize wall-thickness distribution; Lightweighting bottle grammage and closure/neck finish; Increase Post-Consumer Recycled (PCR) resin ratio"
+    },
+    {
+      "division": "Home Care",
+      "brand": "Rinso Professional",
+      "category": "Institutional Laundry",
+      "skus": "4.5 L, 5 L",
+      "format": "Large Rigid Jerrycan with screw cap & handle",
+      "primaryMaterial": "Extrusion Blow-Molded HDPE",
+      "secondaryPackaging": "Outer Shipper Carton or Strapped Pallet",
+      "opportunity": "Convert Jerrycan to Bag-in-Box (BIB): Slashes plastic weight up to 70%, collapses dead storage space, and optimizes pallet freight density; Jerrycan grammage lightweighting if retained"
+    },
+    {
+      "division": "Home Care",
+      "brand": "Sunlight",
+      "category": "Dishwashing Liquid (Retail)",
+      "skus": "90 ml, 210 ml, 650 ml, 755 ml, 1.5 L, 2 L",
+      "format": "Small Sachets, Stand-up Refill Pouches (with/without pour spout), Pump Bottles",
+      "primaryMaterial": "PET / LLDPE laminate; PET bottle with PP dispensing pump",
+      "secondaryPackaging": "Shrink-bundled multi-packs into Corrugated Master Cases",
+      "opportunity": "Pouch substrate thinning and footprint harmonization; Optimize pouch spout/fitment grammage; Lightweight preforms on PET pump bottles"
+    },
+    {
+      "division": "Home Care",
+      "brand": "Sunlight Pro",
+      "category": "Commercial Dishwashing (HoReCa)",
+      "skus": "4.5 L, 5 L",
+      "format": "Heavy-Duty Rigid Jerrycan",
+      "primaryMaterial": "Blow-Molded HDPE",
+      "secondaryPackaging": "Corrugated Shipper Carton",
+      "opportunity": "Transition to Bag-in-Box (BIB 5L / 10L) or heavy-duty spouted flexible barrier bags; Optimize outer shipper corrugated flute grade (B-flute vs. C-flute)"
+    },
+    {
+      "division": "Home Care",
+      "brand": "Molto",
+      "category": "Fabric Softener & Care",
+      "skus": "10–18 ml (sachet), 250 ml (spray refill), 650 ml, 720 ml, 1.6 L",
+      "format": "Strip Sachets, Stand-up Pouches, Trigger Spray Bottles",
+      "primaryMaterial": "PET / PE laminate; HDPE bottle with PP trigger sprayer",
+      "secondaryPackaging": "Corrugated Case Box",
+      "opportunity": "Strip out over-engineered barrier layers on fragrance sachets; Standardize fitment/spout diameters across pouch SKUs; Optimize trigger sprayer dip-tube and mechanism weight"
+    },
+    {
+      "division": "Home Care",
+      "brand": "Super Pell",
+      "category": "Floor Cleaner",
+      "skus": "280 ml, 770 ml, 1.5 L, 4 L / 5 L (Pro)",
+      "format": "Stand-up Refill Pouches, HDPE Jerrycans",
+      "primaryMaterial": "PET / PE laminate; Blow-molded HDPE",
+      "secondaryPackaging": "Corrugated Master Shippers",
+      "opportunity": "Optimize seal integrity and burst resistance on high-volume pouches; Pallet cube utilization redesign on outer shippers to add +1 tier per pallet"
+    },
+    {
+      "division": "Home Care",
+      "brand": "Wipol",
+      "category": "Disinfectant & Pine Cleaner",
+      "skus": "200 ml, 750 ml, 1.5 L (pouch), 4.5 L (jerigen)",
+      "format": "Refill Stand-up Pouches, Rigid Jerrycans",
+      "primaryMaterial": "PET / PE laminate; Blow-molded HDPE",
+      "secondaryPackaging": "Corrugated Case Box",
+      "opportunity": "Environmental Stress Crack Resistance (ESCR) audit to safely down-gauge resin against active pine/solvent ingredients"
+    },
+    {
+      "division": "Home Care",
+      "brand": "Domestos",
+      "category": "Thick Bleach Toilet Cleaner",
+      "skus": "450 ml, 750 ml",
+      "format": "Angled-Neck Bottles with directional nozzle",
+      "primaryMaterial": "Blow-molded HDPE Bottle, PP Child-Resistant Closure (CRC)",
+      "secondaryPackaging": "Corrugated Shipper Carton",
+      "opportunity": "Wall-thickness distribution control on angled neck; Lightweighting nozzle cap and bottle neck finish"
+    },
+    {
+      "division": "Foods & UFS",
+      "brand": "Bango",
+      "category": "Sweet Soy Sauce (Retail)",
+      "skus": "135 ml, 275 ml (glass); 520 ml, 735 ml, 1.5 kg (refill pouch)",
+      "format": "Glass Bottles (crown/screw cap), Stand-up Pouches with/without spout",
+      "primaryMaterial": "Flint Glass; PET / Nylon (BOPA) / PE flexible laminate",
+      "secondaryPackaging": "Corrugated Partition Shippers",
+      "opportunity": "Glass-to-PET conversion or lightweighting glass bottle molds; Pouch barrier downgauging (optimizing Nylon layer for viscosity/puncture resistance)"
+    },
+    {
+      "division": "Foods & UFS",
+      "brand": "Bango",
+      "category": "Sweet Soy Sauce (HoReCa / UFS)",
+      "skus": "6.2 kg (Jerrycan / Pouch)",
+      "format": "Large Blow-Molded Jerrycan / Heavy Pouch",
+      "primaryMaterial": "Heavy Blow-Molded HDPE Jerrycan",
+      "secondaryPackaging": "Master Corrugated Shipper Box",
+      "opportunity": "Jerrycan-to-Bag-in-Box (BIB) Conversion: Solves product evacuation loss (thick soy sauce sticks to rigid walls), cuts plastic resin cost, and eliminates empty drum handling"
+    },
+    {
+      "division": "Foods & UFS",
+      "brand": "Royco",
+      "category": "Bouillon & Seasoning Powder (Retail)",
+      "skus": "8 g, 90 g, 230 g, 460 g, 1 kg",
+      "format": "Small Renceng Sachets, Gusseted Pouches, Zipper Stand-up Pouches",
+      "primaryMaterial": "Metallized PET (MPET) / PE, Foil (PET/AL/PE) laminates",
+      "secondaryPackaging": "Corrugated Master Cases",
+      "opportunity": "Down-gauge metallized barrier thickness while maintaining moisture barrier (anti-caking); Pouch footprint harmonization across grammages to minimize trim waste"
+    },
+    {
+      "division": "Foods & UFS",
+      "brand": "Royco / Knorr UFS",
+      "category": "Seasoning Powder & Meat Extracts (HoReCa)",
+      "skus": "1 kg, 1.5 kg, 2 kg",
+      "format": "High-Barrier Pouches, Resealable Plastic Buckets/Tubs",
+      "primaryMaterial": "PET / AL / PE laminates; Injection-Molded PP Tubs with tamper-evident lids",
+      "secondaryPackaging": "Corrugated Shipper Carton",
+      "opportunity": "Replace Rigid Plastic Tubs with High-Barrier Zipper Stand-up Pouches: Reduces container unit cost by 40–60% and frees up commercial kitchen storage; Fine-tune WVTR (Water Vapor Transmission Rate) to prevent lump formation"
+    },
+    {
+      "division": "Foods & UFS",
+      "brand": "Knorr",
+      "category": "Demi-Glace, Rostip, Soup Bases & Potato Flakes",
+      "skus": "1 kg, 2 kg (powders), 4 kg (potato flakes)",
+      "format": "Gusseted High-Barrier Foil Pouches, Multi-Wall Paper Sacks",
+      "primaryMaterial": "PET / AL / LLDPE foil pouches; Multi-ply Kraft paper sack with PE inner liner",
+      "secondaryPackaging": "Corrugated Shipper Box",
+      "opportunity": "Standardize rollstock web-widths across form-fill-seal lines; Reduce multi-wall paper sack ply grammage (e.g., from 3-ply to 2-ply high-performance extensible kraft)"
+    },
+    {
+      "division": "Foods & UFS",
+      "brand": "Hellmann’s",
+      "category": "Mayonnaise & Dressings (UFS)",
+      "skus": "1 L (Magic Mayo), 3 L (Real Mayo Tub)",
+      "format": "Spouted/Cut Flexible Pouches, Thermoformed / Injection Tubs",
+      "primaryMaterial": "Multi-layer Barrier Film (EVOH/PE); Injection-Molded PP Tub + Lid with handle",
+      "secondaryPackaging": "Corrugated Shipper Carton",
+      "opportunity": "Convert 3L PP Tubs to Spouted Barrier Pouch or Bag-in-Box: Eliminates tub rim-cracking during transit, lowers resin spend, and improves dispensing yield for kitchens"
+    },
+    {
+      "division": "Foods & UFS",
+      "brand": "SariWangi",
+      "category": "Tea (Retail & HoReCa)",
+      "skus": "25s, 50s, 100s tea bags, bulk foodservice packs",
+      "format": "Inner-wrapped paper tea bags inside folding carton",
+      "primaryMaterial": "Duplex Board / Folding Box Board (FBB), BOPP Overwrap Film, non-woven filter paper",
+      "secondaryPackaging": "Corrugated Master Shippers",
+      "opportunity": "Substrate board downgauging (caliper reduction on duplex carton); Optimize BOPP tear-tape overwrap film gauge; Corrugated shipper dimension re-engineering to maximize container/truck load factor"
+    }
+  ],
+  "metalCans": [
+    {
+      "category": "Beverage Cans",
+      "construction": "2-Piece Aluminum",
+      "material": "AA3104 Body / AA5182 End (Draw & Wall Ironing - DWI)",
+      "sheetGauge": "0.270−0.290",
+      "wallThickness": "0.090−0.110 (90−110 μm)",
+      "endGauge": "0.200−0.220 (End)",
+      "sizes": "• Standard: ∅66×115−157 mm (330−500 ml)• Sleek: ∅58×145−156 mm (310−355 ml)• Slim: ∅53×134−146 mm (200−250 ml)",
+      "closure": "SOT (Stay-On Tab) / LOE / RPT (Neck: 200/202/204/206)",
+      "estimatedPriceUsd": "$0.08 – $0.15 (Can + SOT/LOE End)"
+    },
+    {
+      "category": "Food & Specialty Cans",
+      "construction": "2-Piece Aluminum",
+      "material": "Aluminum / ETP (Draw & Redraw - DRD)",
+      "sheetGauge": "0.200−0.260",
+      "wallThickness": "0.180−0.240 (Uniform wall)",
+      "endGauge": "0.200−0.250 (End)",
+      "sizes": "• Shallow Draw: ∅65−84×30−50 mm (100−200 g)• Deep Draw: ∅73−83×85−110 mm (300−400 g)",
+      "closure": "Full Aperture EOE / Peel-Off Foil End",
+      "estimatedPriceUsd": "$0.12 – $0.22 (Can + EOE End)"
+    },
+    {
+      "category": "Beverage Cans",
+      "construction": "3-Piece Tinplate",
+      "material": "Electrolytic Tinplate (ETP) / TFS (Welded Body + Ends)",
+      "sheetGauge": "0.150−0.180",
+      "wallThickness": "0.150−0.180 (Uniform wall)",
+      "endGauge": "0.180−0.210 (Bottom/Top End)",
+      "sizes": "• 202 × 509 (∅52×142 mm, 240 ml)• 211 × 400 (∅65×101 mm, 300 ml)",
+      "closure": "SOT / RPT Easy-Open Ends",
+      "estimatedPriceUsd": "$0.10 – $0.18 (Body + Bottom & Top Ends)"
+    },
+    {
+      "category": "Food & Processed Cans",
+      "construction": "3-Piece Tinplate",
+      "material": "Electrolytic Tinplate (ETP) (Welded Body + Ends)",
+      "sheetGauge": "0.160−0.280",
+      "wallThickness": "• Small (<400g): 0.160−0.200• Medium (400−1000g): 0.180−0.230• Institutional (3kg): 0.250−0.280",
+      "endGauge": "0.200−0.260 (End)",
+      "sizes": "• 211 × 400 (300 g)• 300 × 407 (400 g)• 307 × 409 (425 g)• 603 × 700 (3 kg / No. 10)",
+      "closure": "Full-Aperture Steel/Alu EOE / Sanitary Plain End",
+      "estimatedPriceUsd": "$0.15 – $0.35 (Standard 300g–425g)$0.80 – $1.40 (Institutional #10)"
+    },
+    {
+      "category": "Dry & Powder Cans",
+      "construction": "3-Piece Tinplate",
+      "material": "Electrolytic Tinplate (ETP) (Welded Body + Ends)",
+      "sheetGauge": "0.200−0.250",
+      "wallThickness": "0.200−0.250 (Uniform wall)",
+      "endGauge": "0.220−0.250 (Bottom) / 0.060−0.080 (Alu Foil)",
+      "sizes": "• 401 × 506 (400 g)• 502 × 708 (900 g infant formula)",
+      "closure": "Peel-Off Foil Membrane (PO-E) + Plastic Snap-On Overcap",
+      "estimatedPriceUsd": "$0.45 – $0.85 (400g size)$0.75 – $1.35 (900g size with PO-E + Plastic Cap)"
+    },
+    {
+      "category": "Personal Care / Pharma Aerosols",
+      "construction": "1-Piece Monobloc Aluminum",
+      "material": "Pure Aluminum 99.5% (Impact Extrusion)",
+      "sheetGauge": "0.350−0.550",
+      "wallThickness": "0.350−0.550 (Thicker shoulder/base)",
+      "endGauge": "Monobloc design (Integrated Base & Shoulder)",
+      "sizes": "• Monobloc Slim: ∅35/45/53×100−200 mm• Standard: ∅66×140−240 mm",
+      "closure": "1-inch (25.4 mm) Valve Aperture + Valve Assembly + Actuator + Overcap",
+      "estimatedPriceUsd": "$0.22 – $0.45 (Can body only)$0.35 – $0.65 (Complete system incl. valve/actuator/cap)"
+    },
+    {
+      "category": "Household / Industrial Aerosols",
+      "construction": "3-Piece Tinplate",
+      "material": "Electrolytic Tinplate (ETP) / TFS (Welded Body + Cone & Dome)",
+      "sheetGauge": "0.180−0.240",
+      "wallThickness": "0.180−0.240 (Uniform wall)",
+      "endGauge": "0.280−0.380 (Cone) / 0.280−0.350 (Bottom Dome)",
+      "sizes": "• Necked-In / Straight-Wall: ∅45/52/65×100−300 mm (100−750 ml)",
+      "closure": "1-inch (25.4 mm) Valve Aperture + Aerosol Valve + Actuator + Overcap",
+      "estimatedPriceUsd": "$0.18 – $0.32 (Can body with cone & dome)$0.28 – $0.50 (Complete assembly)"
+    }
+  ],
+  "paperboard": [
+    {
+      "grade": "Duplex Grey Back (GD2/GD3)",
+      "usage": "Low-cost inner boxes; hardware packaging; tissue boxes; footwear boxes; mass-market packaging",
+      "grammage": "230 - 450 gsm (Light: 230-270; Standard: 300-350; Heavy: 400-450)",
+      "bulk": "Standard Bulk (1.25 - 1.35 cm³/g)",
+      "stiffness": "Moderate (Requires higher grammage for structural rigidity)",
+      "visualIdentity": "Front: Coated medium white (75-82% brightness) | Back: Grey unbleached recycled",
+      "pricePerTonneUsd": "$550 – $680",
+      "costSavingStrategy": "Baseline benchmark (cheapest). Use for non-premium inner boxes where inner visual aesthetics do not matter."
+    },
+    {
+      "grade": "Duplex White Back (GT)",
+      "usage": "Inner packaging requiring clean interior presentation; household goods; dry food cartons",
+      "grammage": "210 - 450 gsm (Standard: 210; 230; 250; 300; 350; 400; 450)",
+      "bulk": "Standard Bulk (1.30 - 1.40 cm³/g)",
+      "stiffness": "Moderate to Good (Balanced rigidity for multi-layer board)",
+      "visualIdentity": "Front: Coated white surface | Back: Off-white/white finish for cleaner interior",
+      "pricePerTonneUsd": "$650 – $780",
+      "costSavingStrategy": "Switch from FBB GC2 to Duplex White Back if internal cleanliness is required but high brightness/stiffness can be compromised for 10–15% savings."
+    },
+    {
+      "grade": "FBB GC2",
+      "usage": "Confectionery; food cartons; tea; pharmaceuticals; standard retail packaging",
+      "grammage": "200 - 380 gsm (Sizes: 200; 215; 230; 250; 270; 290; 300; 325; 350; 380)",
+      "bulk": "High Bulk (1.61 - 1.69 cm³/g) (e.g. 250g = 420 µm)",
+      "stiffness": "High (MD: 7.9 - 55.0 mN.m | CD: 3.7 - 25.0 mN.m)",
+      "visualIdentity": "Front: Glossy smooth white (91% brightness) | Back: Cream/manila reverse side",
+      "pricePerTonneUsd": "$700 – $850",
+      "costSavingStrategy": "Value-Engineered Choice: Replaces GC1 when back-side printing is unnecessary. High yield gain and rigidity per grammage."
+    },
+    {
+      "grade": "FBB GC1 Hi-Bulk",
+      "usage": "Cosmetics; pharmaceuticals; healthcare; dry food; electronics; book covers",
+      "grammage": "215 - 380 gsm (Sizes: 215; 225; 235; 250; 270; 295; 305; 325; 350; 380)",
+      "bulk": "Ultra-High Bulk (1.41 - 1.60 cm³/g) (e.g. 250g = 380 µm)",
+      "stiffness": "High / Structural (MD: 7.8 - 39.5 mN.m | CD: 3.7 - 18.8 mN.m)",
+      "visualIdentity": "Front: Coated white (91% brightness) | Back: Smooth white coated reverse",
+      "pricePerTonneUsd": "$750 – $900",
+      "costSavingStrategy": "Grammage Down-Gauging Opportunity: Down-gauge GSM by 10–15% (e.g. 300g to 270g Hi-Bulk) while keeping equal box caliper and stiffness."
+    },
+    {
+      "grade": "FBB GC1 Plus / Premium Ivory",
+      "usage": "Cosmetics; premium gift boxes; luxury chocolate; healthcare; graphic applications",
+      "grammage": "190 - 350 gsm (Sizes: 190; 210; 230; 250; 270; 300; 350)",
+      "bulk": "Medium/Standard Bulk (1.29 - 1.40 cm³/g) (e.g. 250g = 340 µm)",
+      "stiffness": "Balanced Stiffness (MD: 4.2 - 21.7 mN.m | CD: 2.0 - 10.7 mN.m)",
+      "visualIdentity": "Front & Back: Smooth high whiteness (91%) double-sided printability high gloss",
+      "pricePerTonneUsd": "$800 – $980",
+      "costSavingStrategy": "Over-Specification Risk Review: Downgrade to GC2 or GC1 Hi-Bulk if double-sided HD printing isn't required for an immediate $80–$150/ton price reduction."
+    }
+  ],
+  "petPreforms": [
+    {
+      "industry": "Food and Beverage",
+      "productType": "Packaged Water",
+      "targetVolumes": "350 ml / 600 ml / 1500 ml",
+      "neckFinish": "30.25 / 29.25",
+      "preformWeight": "350ml: 12.5 g / 600ml: 12.5 g/  1500ml: 32.0 g",
+      "closureWeight": "29.25: ~1.1 g / 30.25: ~1.3 g",
+      "fillingWindow": "Ambient Filling(approx. 20°C–25°C)• Option A: N₂ dosed + headspace• Option B: Full fill (no N₂, no headspace)"
+    },
+    {
+      "industry": "Food and Beverage",
+      "productType": "CSD (Carbonated Soft Drink)",
+      "targetVolumes": "250 ml/ 350 ml/ 1000 ml",
+      "neckFinish": "PCO 1881(Short neck 28mm)",
+      "preformWeight": "250ml: 13.0 g  / 350ml: 16.0 g  / 1000ml: 32.0 g",
+      "closureWeight": "PCO 1881 (CSD Grade):~2.00 g",
+      "fillingWindow": "Cold / Ambient Pressurized(4°C–15°C)Strict headspace required (~5%–7%) for gas expansion. No N₂ dosing."
+    },
+    {
+      "industry": "Food and Beverage",
+      "productType": "Hot Fill (Juices, Teas, Sports Drinks)",
+      "targetVolumes": "300 ml / 500 ml",
+      "neckFinish": "PCO 1881 HF(28mm Heat-Set Optimized)",
+      "preformWeight": "300ml: 17.0 g / 500ml: 25.0 g",
+      "closureWeight": "PCO 1881 (Hot Fill Grade):~2.35 g",
+      "fillingWindow": "High Temp Filling(82°C–92°C followed by cooling inversion)Standard headspace required (~4%–5%) for vacuum panels. No N₂ dosing."
+    },
+    {
+      "industry": "Food and Beverage",
+      "productType": "Aseptic (RTD Teas, Dairy, Coffee)",
+      "targetVolumes": "300 ml / 500 ml",
+      "neckFinish": "PCO 1881(Short neck 28mm)",
+      "preformWeight": "300ml: 11.5 g  /  g500ml: 15.5 g",
+      "closureWeight": "PCO 1881 (Aseptic Grade):~1.85 g",
+      "fillingWindow": "Cold Sterile Filling(Ambient temp into chemically sterilized bottles)Variable headspace. Filled with sterile air or light N₂ flush for O2​ control."
+    }
+  ],
+  "flexSubstrates": [
+    {
+      "substrate": "BOPP",
+      "density": "0.90−0.91",
+      "thicknessUm": "12",
+      "otr": "1,500−2,000",
+      "wvtr": "4.0−6.0",
+      "protection": "Moisture: Moderate/GoodOxygen: PoorUV: None (Clear)",
+      "applications": "Dry noodles, biscuits (short shelf life), bread wrappers, clear outer bags.",
+      "role": "Outer printing web / reverse printing layer."
+    },
+    {
+      "substrate": "CPP",
+      "density": "0.90−0.91",
+      "thicknessUm": "20",
+      "otr": "2,000−3,000",
+      "wvtr": "6.0−9.0",
+      "protection": "Moisture: ModerateOxygen: PoorUV: None",
+      "applications": "Pasta, instant noodles (inner layer), bakery bags.",
+      "role": "Low-temp heat sealing layer; high clarity & burst strength."
+    },
+    {
+      "substrate": "PET",
+      "density": "1.38−1.40",
+      "thicknessUm": "12",
+      "otr": "100−130",
+      "wvtr": "20.0−30.0",
+      "protection": "Moisture: ModerateOxygen: GoodUV: Low",
+      "applications": "Coffee pouches, snack outer webs, sauces, seasoning sachets.",
+      "role": "Outer layer providing dimensional stability, high heat resistance, and gas barrier."
+    },
+    {
+      "substrate": "PA / Nylon",
+      "density": "1.13−1.15",
+      "thicknessUm": "15",
+      "otr": "25−35 (dry)",
+      "wvtr": "150.0−250.0",
+      "protection": "Moisture: Poor (hygroscopic)Oxygen: ExcellentUV: Low",
+      "applications": "Vacuum-packed meat, sausages, frozen food, retort pouch bags.",
+      "role": "Puncture resistance, toughness, and oxygen barrier."
+    },
+    {
+      "substrate": "HDPE",
+      "density": "0.94−0.97",
+      "thicknessUm": "30",
+      "otr": "1,800−2,500",
+      "wvtr": "3.0−5.0",
+      "protection": "Moisture: HighOxygen: PoorUV: Low/Translucent",
+      "applications": "Cereal box liners, dry mix pouches, bulk rice bags.",
+      "role": "Sealant layer; high moisture barrier and stiffness."
+    },
+    {
+      "substrate": "LLDPE",
+      "density": "0.91−0.93",
+      "thicknessUm": "20",
+      "otr": "4,000−6,000",
+      "wvtr": "10.0−15.0",
+      "protection": "Moisture: ModerateOxygen: PoorUV: None",
+      "applications": "Heavy-duty sacks, bulk frozen food, lamination sealant layers.",
+      "role": "primary inner sealant web; hermetic seal integrity."
+    },
+    {
+      "substrate": "Pearlised PP",
+      "density": "0.90−0.91",
+      "thicknessUm": "20",
+      "otr": "1,500−2,000",
+      "wvtr": "5.0−7.0",
+      "protection": "Moisture: GoodOxygen: PoorUV: Moderate (opaque white)",
+      "applications": "Ice creams, single-serve chocolates, wafers, soft candy wrappers.",
+      "role": "White opaque aesthetic, density reduction, partial light blocking."
+    },
+    {
+      "substrate": "Met PET",
+      "density": "1.38−1.40",
+      "thicknessUm": "12",
+      "otr": "0.5−2.0",
+      "wvtr": "0.5−1.5",
+      "protection": "Moisture: HighOxygen: ExcellentUV / Light: High (complete shade)",
+      "applications": "High-fat snacks, roasted peanuts, fried chips, powdered milk, coffee.",
+      "role": "High-barrier barrier layer; prevents rancidity (lipid oxidation) & crisp loss."
+    },
+    {
+      "substrate": "Met PP",
+      "density": "0.90−0.91",
+      "thicknessUm": "20",
+      "otr": "15−50",
+      "wvtr": "0.5−1.5",
+      "protection": "Moisture: HighOxygen: Very GoodUV / Light: High",
+      "applications": "Fried snacks, crispy wafers, instant noodle seasoning sachets, biscuits.",
+      "role": "Combined moisture barrier and light barrier sealant/middle layer."
+    }
+  ],
+  "flexStructures": [
+    {
+      "type": "1",
+      "category": "Medium Barrier",
+      "combination": "BOPP 20 μm // LLDPE 28 μm",
+      "otr": "1,500−2,000",
+      "wvtr": "3.5−5.0",
+      "layerRoles": "Outer: High clarity printingInner: Low temp hermetic sealant",
+      "applications": "Dry noodles, bread wrappers, dry bulk produce, salt packaging."
+    },
+    {
+      "type": "2",
+      "category": "Medium Barrier",
+      "combination": "PET 12 μm // LLDPE 28 μm",
+      "otr": "100−130",
+      "wvtr": "10.0−15.0",
+      "layerRoles": "Outer: High thermal/tensile resistanceInner: Tough seal & burst resistance",
+      "applications": "Sugar pouches, oil pouches, liquid detergent refill packs, frozen food."
+    },
+    {
+      "type": "3",
+      "category": "High Barrier",
+      "combination": "BOPP 20 μm // VMCPP 25 μm",
+      "otr": "15−30",
+      "wvtr": "0.5−1.2",
+      "layerRoles": "Outer: Reverse print webInner: Metallized light/moisture barrier + seal layer",
+      "applications": "Crispy wafers, extruded snack food, biscuits, instant noodle seasoning."
+    },
+    {
+      "type": "4",
+      "category": "High Barrier",
+      "combination": "PET 12 μm // VMCPP 25 μm",
+      "otr": "1.0−2.0",
+      "wvtr": "0.5−1.0",
+      "layerRoles": "Outer: Heat-resistant print webInner: Gas/moisture barrier + low-temp sealant",
+      "applications": "Roasted peanuts, high-fat snacks, chocolate bars, fried chips."
+    },
+    {
+      "type": "5",
+      "category": "Ultra High Barrier",
+      "combination": "PET 12 μm // VMPET 12 μm // LLDPE 30 μm",
+      "otr": "0.5−1.0",
+      "wvtr": "0.5−1.0",
+      "layerRoles": "Outer: Print webMid: Max O2​/UV barrierInner: Heavy seal & oil resistance",
+      "applications": "Ground coffee, milk powder, seasonings, high-shelf-life nut mix."
+    }
+  ],
+  "flexCosting": [
+    {
+      "substrate": "OPP 20 µm",
+      "density": 0.9,
+      "gsm": 18.0,
+      "usdPerKg": 2.0,
+      "usdPerM2": 0.04,
+      "idrPerM2": 720
+    },
+    {
+      "substrate": "PET 12 µm",
+      "density": 1.39,
+      "gsm": 16.7,
+      "usdPerKg": 1.8,
+      "usdPerM2": 0.03,
+      "idrPerM2": 540
+    },
+    {
+      "substrate": "VMCPP 25 µm",
+      "density": 0.9,
+      "gsm": 22.5,
+      "usdPerKg": 2.4,
+      "usdPerM2": 0.05,
+      "idrPerM2": 900
+    },
+    {
+      "substrate": "VMPET 12 µm",
+      "density": 1.39,
+      "gsm": 16.7,
+      "usdPerKg": 2.4,
+      "usdPerM2": 0.05,
+      "idrPerM2": 900
+    },
+    {
+      "substrate": "LLDPE 28 µm",
+      "density": 0.92,
+      "gsm": 25.8,
+      "usdPerKg": 1.95,
+      "usdPerM2": 0.04,
+      "idrPerM2": 756
+    },
+    {
+      "substrate": "LLDPE 30 µm",
+      "density": 0.92,
+      "gsm": 27.6,
+      "usdPerKg": 1.95,
+      "usdPerM2": 0.05,
+      "idrPerM2": 864
+    }
+  ],
+  "pertaminaProposal": {
+    "ref": "VPR-PRO-PTM-2026-1021",
+    "date": "October 21, 2026",
+    "client": "PT Pertamina Lubricants",
+    "consortium": [
+      "PT Valupak Reka Tama (Turnkey Integrator)",
+      "Amcor Flexibles (High-Barrier Liners)",
+      "PT Kati Kartika Murni (Heavy-Duty Corrugated Outer Boxes)"
+    ],
+    "signatory": "Dwi Cahyo Sasongko (Dwi.Cahyo@Valupak.ID | 0812 9858 1288)",
+    "slides": [
+      "/materials/pertamina-bib-slides/slide-1.png",
+      "/materials/pertamina-bib-slides/slide-2.png",
+      "/materials/pertamina-bib-slides/slide-3.png",
+      "/materials/pertamina-bib-slides/slide-4.png",
+      "/materials/pertamina-bib-slides/slide-5.png",
+      "/materials/pertamina-bib-slides/slide-6.png",
+      "/materials/pertamina-bib-slides/slide-7.png",
+      "/materials/pertamina-bib-slides/slide-8.png"
+    ],
+    "comparison": [
+      {
+        "parameter": "Primary Container",
+        "base20L": "IDR 44,000 – 48,000 (20×1L HDPE)",
+        "bib20L": "IDR 14,500 – 15,800 (Amcor Liner)",
+        "base4L": "IDR 8,800 – 9,600 (4×1L HDPE)",
+        "bib4L": "IDR 4,800 – 5,500 (Amcor Liner)"
+      },
+      {
+        "parameter": "Secondary Shipper Box",
+        "base20L": "IDR 12,000 (Master carton)",
+        "bib20L": "IDR 8,500 – 9,200 (KKM BIB Box)",
+        "base4L": "IDR 3,500 (Master carton alloc.)",
+        "bib4L": "IDR 3,200 – 3,600 (KKM Printed Box)"
+      },
+      {
+        "parameter": "Total Packaging BOM",
+        "base20L": "IDR 56,000 – 60,000 / 20L",
+        "bib20L": "IDR 23,000 – 25,000 / 20L",
+        "base4L": "IDR 12,300 – 13,100 / 4L",
+        "bib4L": "IDR 8,000 – 9,100 / 4L"
+      },
+      {
+        "parameter": "Direct Cost Delta",
+        "base20L": "Baseline",
+        "bib20L": "- IDR 33,000 to - IDR 35,000 / 20L",
+        "base4L": "Baseline",
+        "bib4L": "- IDR 4,000 to - IDR 4,300 / 4L"
+      },
+      {
+        "parameter": "Net System Saving",
+        "base20L": "Baseline",
+        "bib20L": "Up to 30% Net Cost Reduction",
+        "base4L": "Baseline",
+        "bib4L": "25% – 30% Net Cost Reduction"
+      },
+      {
+        "parameter": "Virgin Plastic Weight",
+        "base20L": "~1,100 g (20 HDPE bottles)",
+        "bib20L": "~155 g (~85% reduction)",
+        "base4L": "~220 g (4 HDPE bottles)",
+        "bib4L": "~45 g (~80% reduction)"
+      },
+      {
+        "parameter": "Pallet Load Density",
+        "base20L": "48 pails / pallet",
+        "bib20L": "60 BIB units / pallet (+25%)",
+        "base4L": "Baseline",
+        "bib4L": "+15–20% cube efficiency"
+      },
+      {
+        "parameter": "Fluid Trapped / Yield",
+        "base20L": "100–200 ml trapped",
+        "bib20L": "<15 ml loss (<0.1% waste)",
+        "base4L": "High residual cling",
+        "bib4L": "Near-total evacuation"
+      }
+    ],
+    "moq20L": "10,000 sets (Amcor Liner + KKM Heavy-Duty Box)",
+    "moq4L": "15,000 sets (Amcor Liner + KKM Litho/Flexo Box)",
+    "leadTime": "Sampling: 4–6 weeks | Commercial Production: 3–4 weeks DDP (Jakarta / Cilacap / Gresik)"
+  },
+  "valupakCredentials": {
+    "customers": [
+      {
+        "name": "Coca-Cola Indonesia",
+        "scope": "Packaging Optimisation, Quality Monitoring & Bag-in-Box Innovation"
+      },
+      {
+        "name": "Kalbe Pharma",
+        "scope": "Packaging Optimisation"
+      },
+      {
+        "name": "Mayora",
+        "scope": "Packaging Optimisation & Bag-in-Box Innovation"
+      },
+      {
+        "name": "Kaldu Sari Nabati",
+        "scope": "Bag-in-Box Innovation"
+      },
+      {
+        "name": "Sinarmas Agro",
+        "scope": "Bag-in-Box Innovation"
+      },
+      {
+        "name": "RaduFood",
+        "scope": "Packaging Optimisation"
+      }
+    ],
+    "partners": [
+      {
+        "name": "Amcor Packaging Asia",
+        "role": "Global High-Barrier Flexible Liners & Laminates"
+      },
+      {
+        "name": "PT Kati Kartika Murni (KKM)",
+        "role": "Heavy-Duty Corrugated & BIB Outer Boxes"
+      },
+      {
+        "name": "Parata Asri",
+        "role": "Strategic Packaging Manufacturing Partner"
+      },
+      {
+        "name": "RDS Group (Reycom Document Solusi)",
+        "role": "Print, Packaging & Document Solutions Partner"
+      }
+    ]
+  }
+}

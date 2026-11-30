@@ -1,0 +1,62 @@
+# Firebase App Hosting configuration for Valupak Solution
+# https://firebase.google.com/docs/app-hosting/configure
+
+runConfig:
+  # Scale to zero when idle to stay within the free tier for a 6-10 user team
+  minInstances: 0
+  maxInstances: 4
+  concurrency: 80
+  cpu: 1
+  memoryMiB: 512
+
+env:
+  # Public Firebase Web App config (safe for repository; required at build & runtime)
+  - variable: NEXT_PUBLIC_FIREBASE_API_KEY
+    value: AIzaSyAY4jpp7X84FyN650eHPCkjDGNXu7fSBBo
+    availability:
+      - BUILD
+      - RUNTIME
+
+  - variable: NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN
+    value: valupak-solution.firebaseapp.com
+    availability:
+      - BUILD
+      - RUNTIME
+
+  - variable: NEXT_PUBLIC_FIREBASE_PROJECT_ID
+    value: valupak-solution
+    availability:
+      - BUILD
+      - RUNTIME
+
+  - variable: NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET
+    value: valupak-solution.firebasestorage.app
+    availability:
+      - BUILD
+      - RUNTIME
+
+  - variable: NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID
+    value: "111863932999"
+    availability:
+      - BUILD
+      - RUNTIME
+
+  - variable: NEXT_PUBLIC_FIREBASE_APP_ID
+    value: 1:111863932999:web:886b3a0a9f7be50365e962
+    availability:
+      - BUILD
+      - RUNTIME
+
+  # Server-side Gemini model name
+  - variable: GEMINI_MODEL
+    value: gemini-flash-latest
+    availability:
+      - RUNTIME
+
+  # Server-side Gemini API Key stored securely in Google Cloud Secret Manager
+  # Create this secret via Firebase Console or:
+  #   npx firebase-tools apphosting:secrets:set GEMINI_API_KEY
+  - variable: GEMINI_API_KEY
+    secret: GEMINI_API_KEY
+    availability:
+      - RUNTIME

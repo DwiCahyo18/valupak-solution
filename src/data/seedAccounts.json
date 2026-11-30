@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "acc-01",
+    "no": 1,
+    "companyName": "PT Paragon Technology and Innovation",
+    "industry": "Cosmetics and Personal Care",
+    "affiliationGroup": "",
+    "officeLocation": "Pesanggrahan HQ / Jatake Plant, Tangerang",
+    "consultantTrack": "Insight regarding Paragon overlooking expand to Food and Beverage business",
+    "packagingTrack": "Packaging",
+    "opportunityType": "Both",
+    "contacts": {
+      "management": "Harman Subakat (Group CEO) / Salman Subakat (Chief Strategy Officer)",
+      "supplyChainProcurementRnD": "Alexanto Boyington - Head Procurement / PackDev Team",
+      "commercial": "Amalia Sarah Santi (EVP & Chief Marketing Officer)",
+      "regulatory": "Dwi Handayani / Corporate Regulatory Affairs & Halal Compliance Lead"
+    },
+    "packagingOpportunity": "Secondary packaging automation, eco-friendly cartoning",
+    "nextStep": "Dwi to draft email about FMCG consultant",
+    "status": "Contacted",
+    "assignedPIC": "Dwi",
+    "progressNotes": [
+      {
+        "id": "note-1-1",
+        "text": "Initial pipeline action imported from Nov 2026 directory: Dwi to draft email about FMCG consultant",
+        "authorName": "Dwi",
+        "authorEmail": "dwi@valupak.co.id",
+        "createdAt": "2026-11-15T09:00:00.000Z"
+      }
+    ],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-02",
+    "no": 2,
+    "companyName": "PT Unilever Indonesia Tbk",
+    "industry": "Cosmetics and Personal Care",
+    "affiliationGroup": "",
+    "officeLocation": "Grha Unilever BSD & Cikarang Industrial Estate",
+    "consultantTrack": "Divesting food (30% of business) following ice cream. Food divestment starts in October. Follow up in Q1 2027",
+    "packagingTrack": "",
+    "opportunityType": "Consulting",
+    "contacts": {
+      "management": "Benjie Yap (President Director)",
+      "supplyChainProcurementRnD": "Alper Eroglu (Supply Chain VP / Director) / Packaging Sourcing",
+      "commercial": "Berto Kotze / Amaryllis Esti Wijono (Marketing Directors)",
+      "regulatory": "Director of Regulatory Affairs & Product Compliance Indonesia"
+    },
+    "packagingOpportunity": "High-speed line efficiency, sustainable resin sourcing",
+    "nextStep": "",
+    "status": "Contacted",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-03",
+    "no": 3,
+    "companyName": "PT Kino Indonesia Tbk",
+    "industry": "Cosmetics and Personal Care",
+    "affiliationGroup": "",
+    "officeLocation": "Kino Tower Alam Sutera & Sayung / Cikande Plants",
+    "consultantTrack": "Currently being purchased by Singaporean company",
+    "packagingTrack": "",
+    "opportunityType": "Consulting",
+    "contacts": {
+      "management": "Sidharta Prawira Oetama (President Director)",
+      "supplyChainProcurementRnD": "Hardian - Head of Packaging Development",
+      "commercial": "Vebbyna Kaunang (Director / Chief Commercial Officer)",
+      "regulatory": "Regulatory Affairs & Product Registration Manager"
+    },
+    "packagingOpportunity": "Bottle filling, sachet multi-packing & cartooning",
+    "nextStep": "Pak Iwan will connect with Vebbyna Kaunang",
+    "status": "Contacted",
+    "assignedPIC": "Iwan",
+    "progressNotes": [
+      {
+        "id": "note-3-1",
+        "text": "Initial pipeline action imported from Nov 2026 directory: Pak Iwan will connect with Vebbyna Kaunang",
+        "authorName": "Iwan",
+        "authorEmail": "iwan@valupak.co.id",
+        "createdAt": "2026-11-15T09:00:00.000Z"
+      }
+    ],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Iwan",
+      "email": "iwan@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-04",
+    "no": 4,
+    "companyName": "PT Martina Berto Tbk (Martha Tilaar)",
+    "industry": "Cosmetics and Personal Care",
+    "affiliationGroup": "",
+    "officeLocation": "Kawasan Industri Pulogadung, Jakarta",
+    "consultantTrack": "",
+    "packagingTrack": "Packaging Cost Saving",
+    "opportunityType": "Trading",
+    "contacts": {
+      "management": "Bryan David Emil Tilaar (President Director)",
+      "supplyChainProcurementRnD": "Lidwina Heloa - Procurement Manager",
+      "commercial": "Kilala Tilaar (Director / Corporate Creative & Innovation)",
+      "regulatory": "Corporate Regulatory Affairs & Herbal/Cosmetics Compliance Head"
+    },
+    "packagingOpportunity": "Line retrofitting, secondary packaging standardization",
+    "nextStep": "Will connect with pak Kilala",
+    "status": "Contacted",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [
+      {
+        "id": "note-4-1",
+        "text": "Initial pipeline action imported from Nov 2026 directory: Will connect with pak Kilala",
+        "authorName": "Valupak Strategy Team",
+        "authorEmail": "strategy@valupak.co.id",
+        "createdAt": "2026-11-15T09:00:00.000Z"
+      }
+    ],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-05",
+    "no": 5,
+    "companyName": "PT Mustika Ratu Tbk",
+    "industry": "Cosmetics and Personal Care",
+    "affiliationGroup": "",
+    "officeLocation": "Graha Mustika Ratu (Gatot Subroto) & Ciracas Factory",
+    "consultantTrack": "",
+    "packagingTrack": "Packaging Cost Saving",
+    "opportunityType": "Trading",
+    "contacts": {
+      "management": "Bingar Egidius Situmorang (President Director)",
+      "supplyChainProcurementRnD": "Evita Irmayanti - Head of R&D",
+      "commercial": "Jodi Andrea Suryokusumo (Director) / Commercial Lead",
+      "regulatory": "Head of Regulatory Affairs, Halal & Safety Assurance"
+    },
+    "packagingOpportunity": "Packaging machinery optimization & supply consistency",
+    "nextStep": "Meeting with Koh Ayung about consultant opportunity in Cosmetics and Personal care",
+    "status": "Meeting Scheduled",
+    "assignedPIC": "Koh Ayung",
+    "progressNotes": [
+      {
+        "id": "note-5-1",
+        "text": "Initial pipeline action imported from Nov 2026 directory: Meeting with Koh Ayung about consultant opportunity in Cosmetics and Personal care",
+        "authorName": "Koh Ayung",
+        "authorEmail": "koh.ayung@valupak.co.id",
+        "createdAt": "2026-11-15T09:00:00.000Z"
+      }
+    ],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Koh Ayung",
+      "email": "koh.ayung@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-06",
+    "no": 6,
+    "companyName": "PT Victoria Care Indonesia Tbk",
+    "industry": "Cosmetics and Personal Care",
+    "affiliationGroup": "",
+    "officeLocation": "Puri Indah Financial Tower (HQ) & BSB City Semarang",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Billy Hartono Salim (President Director)",
+      "supplyChainProcurementRnD": "Whendy Yusman Suwito (Director) / Factory Procurement Lead",
+      "commercial": "Sumardi Widjaja (Sales & Ops Director) / Brand Marketing Lead",
+      "regulatory": "Ridhanti Wuri / Regulatory Affairs & Halal Certification Lead"
+    },
+    "packagingOpportunity": "High-speed shrink sleeve & pump bottle cartoning",
+    "nextStep": "",
+    "status": "Prospect",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-07",
+    "no": 7,
+    "companyName": "PT L'Oréal Indonesia",
+    "industry": "Cosmetics and Personal Care",
+    "affiliationGroup": "",
+    "officeLocation": "DBS Bank Tower (HQ) & Cikarang Plant (Jababeka)",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Junaid Murtaza (President Director / Country MD)",
+      "supplyChainProcurementRnD": "Winda Utami - Yasulor Sourcing Manager",
+      "commercial": "Head of Marketing (Consumer Products / Luxe Division)",
+      "regulatory": "Head of Scientific & Regulatory Affairs (SRA Indonesia)"
+    },
+    "packagingOpportunity": "Zero-waste packaging engineering, line audit",
+    "nextStep": "",
+    "status": "Prospect",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-08",
+    "no": 8,
+    "companyName": "PT Mandom Indonesia Tbk",
+    "industry": "Cosmetics and Personal Care",
+    "affiliationGroup": "",
+    "officeLocation": "MM2100 Industrial Town, Cikarang Barat, Bekasi",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Ken Nishimura (President Director)",
+      "supplyChainProcurementRnD": "Khusnul Fajar - Head of Pack Dev",
+      "commercial": "Budi Sudarta (Deputy Director / Senior Executive Officer - Commercial)",
+      "regulatory": "Quality Assurance & Regulatory Compliance Department Manager"
+    },
+    "packagingOpportunity": "Aerosol & bottle line automation, material supply",
+    "nextStep": "",
+    "status": "Prospect",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-09",
+    "no": 9,
+    "companyName": "PT Pertamina Lubricants",
+    "industry": "Automotive and Lubricants",
+    "affiliationGroup": "Pertamina",
+    "officeLocation": "Oil Centre Building (HQ) & Production Unit Jakarta (Tanjung Priok) / Gresik / Cilacap",
+    "consultantTrack": "On going rapport with Lubricants SC team",
+    "packagingTrack": "Packaging",
+    "opportunityType": "Both",
+    "contacts": {
+      "management": "Werry Prayogi (Direktur Utama / President Director)",
+      "supplyChainProcurementRnD": "Freddie Alberto - Director / VP Supply Chain & Distribution",
+      "commercial": "Freddy Anwar (Direktur Sales & Marketing) / Nugroho Setyo Utomo (VP Marketing)",
+      "regulatory": "VP Quality Assurance & Product Technology (SNI / NPT Compliance)"
+    },
+    "packagingOpportunity": "Blow-fill-seal lube bottles, high-load palletizing",
+    "nextStep": "Dwi to continue connection with Freddie",
+    "status": "Contacted",
+    "assignedPIC": "Dwi",
+    "progressNotes": [
+      {
+        "id": "note-9-1",
+        "text": "Initial pipeline action imported from Nov 2026 directory: Dwi to continue connection with Freddie",
+        "authorName": "Dwi",
+        "authorEmail": "dwi@valupak.co.id",
+        "createdAt": "2026-11-15T09:00:00.000Z"
+      }
+    ],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-10",
+    "no": 10,
+    "companyName": "PT Astra Otoparts Tbk (Aspira)",
+    "industry": "Automotive and Lubricants",
+    "affiliationGroup": "",
+    "officeLocation": "Pegangsaan Dua, Kelapa Gading, Jakarta",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Yusak Kristian Solaeman (Presiden Direktur)",
+      "supplyChainProcurementRnD": "David Wilson - Central Procurement Division",
+      "commercial": "Tujuh Martogi Siahaan (Executive Director Commercial Domestic)",
+      "regulatory": "Head of Quality Assurance & Industrial Standard Compliance"
+    },
+    "packagingOpportunity": "Corrugated master case packing, automated strapping",
+    "nextStep": "Pawan to check connection with Solaeman - Presdir of Astra Otoparts",
+    "status": "Contacted",
+    "assignedPIC": "Pawan",
+    "progressNotes": [
+      {
+        "id": "note-10-1",
+        "text": "Initial pipeline action imported from Nov 2026 directory: Pawan to check connection with Solaeman - Presdir of Astra Otoparts",
+        "authorName": "Pawan",
+        "authorEmail": "pawan@valupak.co.id",
+        "createdAt": "2026-11-15T09:00:00.000Z"
+      }
+    ],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Pawan",
+      "email": "pawan@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-11",
+    "no": 11,
+    "companyName": "PT Castrol Indonesia",
+    "industry": "Automotive and Lubricants",
+    "affiliationGroup": "",
+    "officeLocation": "Perkantoran Hijau Arkadia & Cilegon LOBP Plant",
+    "consultantTrack": "",
+    "packagingTrack": "Packaging Cost Saving",
+    "opportunityType": "Trading",
+    "contacts": {
+      "management": "Arif Budiman (Managing Director / Country Head)",
+      "supplyChainProcurementRnD": "Joanne Khoo - Procurement Lead / Supply Chain Operations",
+      "commercial": "Ekza Novtiano (Brand & Product Marketing Head)",
+      "regulatory": "Product Quality & Regulatory Affairs Manager (ESDM & SNI)"
+    },
+    "packagingOpportunity": "Line bottleneck audit, tamper-evident induction seal QA",
+    "nextStep": "",
+    "status": "Contacted",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-12",
+    "no": 12,
+    "companyName": "PT Shell Indonesia (LOBP Marunda)",
+    "industry": "Automotive and Lubricants",
+    "affiliationGroup": "",
+    "officeLocation": "Talavera Office Park & Marunda Lubricants Oil Blending Plant (LOBP)",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Ingrid Siburian (President Director & Country Chair)",
+      "supplyChainProcurementRnD": "Chandra Kharisma - Cluster Procurement Manager",
+      "commercial": "VP Marketing Lubricants Indonesia",
+      "regulatory": "Regulatory Affairs & Product Stewardship Lead"
+    },
+    "packagingOpportunity": "Jerrycan handling automation, end-of-line robotics",
+    "nextStep": "Dwi to connect with Chandra Kharisma",
+    "status": "Contacted",
+    "assignedPIC": "Dwi",
+    "progressNotes": [
+      {
+        "id": "note-12-1",
+        "text": "Initial pipeline action imported from Nov 2026 directory: Dwi to connect with Chandra Kharisma",
+        "authorName": "Dwi",
+        "authorEmail": "dwi@valupak.co.id",
+        "createdAt": "2026-11-15T09:00:00.000Z"
+      }
+    ],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-13",
+    "no": 13,
+    "companyName": "PT Federal Karyatama (ExxonMobil)",
+    "industry": "Automotive and Lubricants",
+    "affiliationGroup": "Exxon",
+    "officeLocation": "Kawasan Industri Modern Cikande, Serang",
+    "consultantTrack": "Acquired by ExxonMobil",
+    "packagingTrack": "",
+    "opportunityType": "Consulting",
+    "contacts": {
+      "management": "Sri Adinegara (Executive Leadership)",
+      "supplyChainProcurementRnD": "Josep Waskita - Head of Technical",
+      "commercial": "Sri Adinegara (Market Development Director EMLI)",
+      "regulatory": "Technical & Product Compliance Manager (SNI / LEMGIGAS NPT)"
+    },
+    "packagingOpportunity": "High-speed capping machines & lubricant bottle cartoners",
+    "nextStep": "Review in Q1 2027",
+    "status": "On Hold",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [
+      {
+        "id": "note-13-1",
+        "text": "Initial pipeline action imported from Nov 2026 directory: Review in Q1 2027",
+        "authorName": "Valupak Strategy Team",
+        "authorEmail": "strategy@valupak.co.id",
+        "createdAt": "2026-11-15T09:00:00.000Z"
+      }
+    ],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-14",
+    "no": 14,
+    "companyName": "PT Motul Indonesia Energy",
+    "industry": "Automotive and Lubricants",
+    "affiliationGroup": "",
+    "officeLocation": "Menara Standard Chartered & Distribution Center Jabodetabek",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Welmart Purba (Managing Director)",
+      "supplyChainProcurementRnD": "Melissa Edwina - Procurement Manager",
+      "commercial": "Bayu Kurniawan (Head of Marketing)",
+      "regulatory": "Technical Support & Regulatory Compliance Lead"
+    },
+    "packagingOpportunity": "Import re-packaging optimization, local bulk-pack lines",
+    "nextStep": "Dwi will connect with Melissa",
+    "status": "Contacted",
+    "assignedPIC": "Dwi",
+    "progressNotes": [
+      {
+        "id": "note-14-1",
+        "text": "Initial pipeline action imported from Nov 2026 directory: Dwi will connect with Melissa",
+        "authorName": "Dwi",
+        "authorEmail": "dwi@valupak.co.id",
+        "createdAt": "2026-11-15T09:00:00.000Z"
+      }
+    ],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-15",
+    "no": 15,
+    "companyName": "PT Idemitsu Lube Techno Indonesia",
+    "industry": "Automotive and Lubricants",
+    "affiliationGroup": "",
+    "officeLocation": "KIIC Karawang Industrial Estate, West Java",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Toshiki Ikeda (President Director)",
+      "supplyChainProcurementRnD": "Masanobu Kitayama (VP Director) / Purchasing & QA Packaging Head",
+      "commercial": "General Manager Sales & Marketing (Industrial / Automotive)",
+      "regulatory": "Quality Control & Technical Compliance Manager"
+    },
+    "packagingOpportunity": "Industrial packaging automation, lean packaging audit",
+    "nextStep": "",
+    "status": "Prospect",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-16",
+    "no": 16,
+    "companyName": "PT Autochem Industry (Prestone)",
+    "industry": "Automotive and Lubricants",
+    "affiliationGroup": "",
+    "officeLocation": "Kawasan Industri Jatake, Tangerang",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Henry Sada (President Director / CEO)",
+      "supplyChainProcurementRnD": "Head of Plant Operations & Material Procurement",
+      "commercial": "Robby Hartono (Brand & Marketing Manager)",
+      "regulatory": "Head of QA & Automotive Fluid Regulatory Compliance"
+    },
+    "packagingOpportunity": "Aerosol can packing, brake fluid bottle capping systems",
+    "nextStep": "",
+    "status": "Prospect",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-17",
+    "no": 17,
+    "companyName": "PT Kalbe Farma Tbk",
+    "industry": "Pharma and Healthcare",
+    "affiliationGroup": "Kalbe Group",
+    "officeLocation": "Kalbe Building Cempaka Putih & Cikarang / Delta Silicon Plant",
+    "consultantTrack": "",
+    "packagingTrack": "Packaging",
+    "opportunityType": "Trading",
+    "contacts": {
+      "management": "Bernadette Ruth Irawati Setiady (President Director)",
+      "supplyChainProcurementRnD": "Yustinus - Supply Chain Head / Central Sourcing Lead",
+      "commercial": "Maria Stefani (Head of Marketing) / Commercial BU Heads",
+      "regulatory": "Corporate Regulatory Affairs Director (BPOM Pharma / CDOB)"
+    },
+    "packagingOpportunity": "Serialization, track-and-trace, high-speed blister cartoning",
+    "nextStep": "To arrange Dinner / Lunch meeting with Patrick Kalona - PhitoKemindo to bridge to key person in Pharma and Healthcare",
+    "status": "Meeting Scheduled",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [
+      {
+        "id": "note-17-1",
+        "text": "Initial pipeline action imported from Nov 2026 directory: To arrange Dinner / Lunch meeting with Patrick Kalona - PhitoKemindo to bridge to key person in Pharma and Healthcare",
+        "authorName": "Valupak Strategy Team",
+        "authorEmail": "strategy@valupak.co.id",
+        "createdAt": "2026-11-15T09:00:00.000Z"
+      }
+    ],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-18",
+    "no": 18,
+    "companyName": "PT Kimia Farma Tbk",
+    "industry": "Pharma and Healthcare",
+    "affiliationGroup": "",
+    "officeLocation": "Jl. Veteran No. 9 Jakarta & Banjaran Plant (Bandung)",
+    "consultantTrack": "Potential",
+    "packagingTrack": "",
+    "opportunityType": "Consulting",
+    "contacts": {
+      "management": "Djagad Prakasa Dwialam (Direktur Utama)",
+      "supplyChainProcurementRnD": "Hadi Kardoko (Direktur Produksi & Supply Chain)",
+      "commercial": "Direktur Komersial / Pemasaran Farmasi",
+      "regulatory": "Head of Regulatory Affairs & Registrasi Produk BPOM"
+    },
+    "packagingOpportunity": "Pharma-grade secondary packaging, automated case packing",
+    "nextStep": "Pawan to keep chasing pak Jagad Kimia Farma",
+    "status": "Contacted",
+    "assignedPIC": "Pawan",
+    "progressNotes": [
+      {
+        "id": "note-18-1",
+        "text": "Initial pipeline action imported from Nov 2026 directory: Pawan to keep chasing pak Jagad Kimia Farma",
+        "authorName": "Pawan",
+        "authorEmail": "pawan@valupak.co.id",
+        "createdAt": "2026-11-15T09:00:00.000Z"
+      }
+    ],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Pawan",
+      "email": "pawan@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-19",
+    "no": 19,
+    "companyName": "PT Dexa Medica",
+    "industry": "Pharma and Healthcare",
+    "affiliationGroup": "",
+    "officeLocation": "Titan Center Bintaro & Palembang / Cikarang JABABEKA Plants",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Ferry Soetikno (President Director / CEO Dexa Group)",
+      "supplyChainProcurementRnD": "Marsella Widjaja - Head of Packaging Dev",
+      "commercial": "Head of Commercial & Marketing (Ethical / OTC / OGB)",
+      "regulatory": "Corporate Regulatory Affairs Director (Ferron / Dexa Group)"
+    },
+    "packagingOpportunity": "GMP packaging line validation, OEE enhancement",
+    "nextStep": "",
+    "status": "Prospect",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-20",
+    "no": 20,
+    "companyName": "PT Tempo Scan Pacific Tbk",
+    "industry": "Pharma and Healthcare",
+    "affiliationGroup": "",
+    "officeLocation": "Tempo Scan Tower (Kuningan) & Kawasan Industri EJIP Cikarang",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "I Made Dharma Wijaya (President Director)",
+      "supplyChainProcurementRnD": "Diana Wirawan / Liza Prasodjo (VP Directors) / Head of Pharma SC",
+      "commercial": "Managing Director Pharma / Consumer Health Marketing",
+      "regulatory": "Head of Regulatory Affairs, Pharmacovigilance & QA"
+    },
+    "packagingOpportunity": "Liquid syrup bottle packaging, tablet blister cartoning",
+    "nextStep": "",
+    "status": "Prospect",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-21",
+    "no": 21,
+    "companyName": "PT Sanbe Farma / Caprifarmindo",
+    "industry": "Pharma and Healthcare",
+    "affiliationGroup": "",
+    "officeLocation": "Cimahi Manufacturing Plant & Padalarang Plant, West Java",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Jahja Santoso (President Director / Founder)",
+      "supplyChainProcurementRnD": "Hendra Setiawan - Plant Manager",
+      "commercial": "Marketing Director (Ethical & Veterinary Division)",
+      "regulatory": "Head of Regulatory Affairs & Registration Dept"
+    },
+    "packagingOpportunity": "Sterile secondary packaging automation, high-speed lines",
+    "nextStep": "",
+    "status": "Prospect",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-22",
+    "no": 22,
+    "companyName": "PT Darya-Varia Laboratoria Tbk",
+    "industry": "Pharma and Healthcare",
+    "affiliationGroup": "",
+    "officeLocation": "South Quarter Cilandak & Gunung Putri Plant, Bogor",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Ian Klopper (President Director)",
+      "supplyChainProcurementRnD": "Director of Supply Chain & Manufacturing Operations",
+      "commercial": "VP Commercial & Marketing Consumer Health",
+      "regulatory": "Director of Regulatory Affairs & Medical Affairs"
+    },
+    "packagingOpportunity": "Strip & blister pack folding cartons, tamper sealing",
+    "nextStep": "",
+    "status": "Prospect",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-23",
+    "no": 23,
+    "companyName": "PT SOHO Global Health Tbk",
+    "industry": "Pharma and Healthcare",
+    "affiliationGroup": "",
+    "officeLocation": "Kawasan Industri Pulogadung, Jakarta Timur",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Rogelio C. La O' Jr. (President Director / CEO)",
+      "supplyChainProcurementRnD": "Dr Raphael Aswin Susilo - VP R&D",
+      "commercial": "VP Sales & Marketing Consumer Health",
+      "regulatory": "VP Quality, Medical & Regulatory Affairs"
+    },
+    "packagingOpportunity": "Herbal extract sachet packing, sustainable carton sourcing",
+    "nextStep": "",
+    "status": "Prospect",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-24",
+    "no": 24,
+    "companyName": "PT Konimex",
+    "industry": "Pharma and Healthcare",
+    "affiliationGroup": "",
+    "officeLocation": "Desa Sanggrahan, Grogol, Sukoharjo / Solo, Central Java",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Rachmadi Joesoef (President Director / CEO)",
+      "supplyChainProcurementRnD": "Head of Purchasing & Packaging Development",
+      "commercial": "Edward Setiawan Joesoef / Head of Commercial OTC & FMCG",
+      "regulatory": "Regulatory Affairs & Product Registration Manager"
+    },
+    "packagingOpportunity": "Confectionery pharma pouching, automated end-of-line case packing",
+    "nextStep": "",
+    "status": "Prospect",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-25",
+    "no": 25,
+    "companyName": "PT Mayora Indah Tbk",
+    "industry": "Snack and Biscuits",
+    "affiliationGroup": "Mayora Group",
+    "officeLocation": "Mayora HQ Daan Mogot & Balaraja / Jayanti Plants",
+    "consultantTrack": "",
+    "packagingTrack": "Packaging",
+    "opportunityType": "Trading",
+    "contacts": {
+      "management": "Andre Sukendra Atmadja (President Director)",
+      "supplyChainProcurementRnD": "TienTien Tanojo - Head of Packaging / Procurement Lead",
+      "commercial": "Ricky Afrianto (Global Marketing Director)",
+      "regulatory": "Head of Corporate Regulatory Affairs & Food Safety"
+    },
+    "packagingOpportunity": "Wafer & biscuit pillow-wrapping, high-density case packing",
+    "nextStep": "",
+    "status": "Contacted",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-26",
+    "no": 26,
+    "companyName": "PT Indofood CBP Sukses Makmur Tbk (Snack Div)",
+    "industry": "Snack and Biscuits",
+    "affiliationGroup": "Indofood Group",
+    "officeLocation": "Indofood Tower Sudirman & Cikupa / Semarang Plants",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Anthoni Salim (Direktur Utama)",
+      "supplyChainProcurementRnD": "Head of Packaging Development & Procurement (Snack Division)",
+      "commercial": "Harry Wibowo / Head of Marketing Snack Food",
+      "regulatory": "Corporate R&D & Regulatory Affairs Manager (Pangan Olahan)"
+    },
+    "packagingOpportunity": "Extruded snack bag making, nitrogen-flush packaging line QA",
+    "nextStep": "Dwi to find connect via Apollo on key person connection",
+    "status": "Contacted",
+    "assignedPIC": "Dwi",
+    "progressNotes": [
+      {
+        "id": "note-26-1",
+        "text": "Initial pipeline action imported from Nov 2026 directory: Dwi to find connect via Apollo on key person connection",
+        "authorName": "Dwi",
+        "authorEmail": "dwi@valupak.co.id",
+        "createdAt": "2026-11-15T09:00:00.000Z"
+      }
+    ],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-27",
+    "no": 27,
+    "companyName": "PT Garudafood Putra Putri Jaya Tbk",
+    "industry": "Snack and Biscuits",
+    "affiliationGroup": "Garudafood",
+    "officeLocation": "Wisma Garudafood Bintaro & Pati / Rancaekek Plants",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Hardianto Atmadja (Direktur Utama)",
+      "supplyChainProcurementRnD": "Fransiskus Johny Soegiarto (Operations Director) / Procurement Head",
+      "commercial": "Ferry Haryanto (Marketing Director)",
+      "regulatory": "Head of Food Safety, Quality Assurance & Regulatory Compliance"
+    },
+    "packagingOpportunity": "Peanut & wafer stick carton multi-packing, automated wrapping",
+    "nextStep": "Meeting plan with Alamjit (Belfoods) and Yoshi (Greenfield) to connect with key person",
+    "status": "Meeting Scheduled",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [
+      {
+        "id": "note-27-1",
+        "text": "Initial pipeline action imported from Nov 2026 directory: Meeting plan with Alamjit (Belfoods) and Yoshi (Greenfield) to connect with key person",
+        "authorName": "Valupak Strategy Team",
+        "authorEmail": "strategy@valupak.co.id",
+        "createdAt": "2026-11-15T09:00:00.000Z"
+      }
+    ],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-28",
+    "no": 28,
+    "companyName": "PT Mondelez Indonesia",
+    "industry": "Snack and Biscuits",
+    "affiliationGroup": "",
+    "officeLocation": "Cikarang Plant (Kawasan Industri Jababeka)",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Khrisma Fitriasari (Country Head of Corporate)",
+      "supplyChainProcurementRnD": "Aji Catur Pamungkas - Plant Head",
+      "commercial": "Head of Marketing (Biscuits & Chocolate)",
+      "regulatory": "Scientific & Regulatory Affairs (SRA) Manager Indonesia"
+    },
+    "packagingOpportunity": "Chocolate flow-wrap, biscuit box collation & robotic palletizing",
+    "nextStep": "",
+    "status": "Prospect",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-29",
+    "no": 29,
+    "companyName": "PT Siantar Top Tbk",
+    "industry": "Snack and Biscuits",
+    "affiliationGroup": "",
+    "officeLocation": "Jl. Tambak Sawah, Waru, Sidoarjo, East Java",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Armin (Direktur Utama / President Director)",
+      "supplyChainProcurementRnD": "Suwanto (Direktur Operasional & Purchasing)",
+      "commercial": "Direktur Sales & Marketing Domestik",
+      "regulatory": "Quality Control & Food Regulatory Compliance Manager"
+    },
+    "packagingOpportunity": "Noodle snack pillow pack, carton erecting & sealing optimization",
+    "nextStep": "",
+    "status": "Prospect",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-30",
+    "no": 30,
+    "companyName": "PT Arnott's Indonesia",
+    "industry": "Snack and Biscuits",
+    "affiliationGroup": "Arnotts AU",
+    "officeLocation": "Jl. Wahab Affan, Medan Satria, Kota Bekasi",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Citra Kemala (President Director)",
+      "supplyChainProcurementRnD": "Merry Mariani - Head of R&D",
+      "commercial": "Marketing Director Sweet Treats & Savory",
+      "regulatory": "Quality Assurance & Regulatory Affairs Lead"
+    },
+    "packagingOpportunity": "Premium tin can seaming, cookie tray loading automation",
+    "nextStep": "",
+    "status": "Prospect",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-31",
+    "no": 31,
+    "companyName": "PT Kokola Group",
+    "industry": "Snack and Biscuits",
+    "affiliationGroup": "",
+    "officeLocation": "Jl. Raya Tenaru Industri, Driyorejo, Gresik, East Java",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Richard Cahadi Sjarif (Director / CEO)",
+      "supplyChainProcurementRnD": "Widya Astriani - Purchasing Head",
+      "commercial": "Managing Director Sales & Marketing (Domestic & Export)",
+      "regulatory": "Head of QA, Food Safety & BPOM Regulatory"
+    },
+    "packagingOpportunity": "Export-grade biscuit tin & pouch packaging, automated shrink wrapping",
+    "nextStep": "",
+    "status": "Prospect",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-32",
+    "no": 32,
+    "companyName": "PT Khong Guan Biscuit Factory Indonesia",
+    "industry": "Snack and Biscuits",
+    "affiliationGroup": "",
+    "officeLocation": "Jl. Raya Bogor KM 26, Ciracas, Jakarta Timur",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Hartono Kweefanus (Direktur Utama / President Director)",
+      "supplyChainProcurementRnD": "Ilham Chaeradipura - Packaging Manager",
+      "commercial": "Kurnia Suprakto / Sales & Marketing GM",
+      "regulatory": "Head of Factory QA & Food Regulatory Affairs"
+    },
+    "packagingOpportunity": "Classic tin container automation, corrugated carton optimization",
+    "nextStep": "",
+    "status": "Prospect",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-33",
+    "no": 33,
+    "companyName": "PT Mayora Indah Tbk (Beverage Div)",
+    "industry": "Beverage",
+    "affiliationGroup": "Mayora Group",
+    "officeLocation": "Mayora HQ Daan Mogot & Pasuruan / Cibitung Beverage Hub",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Hendrik Polisar (Director)",
+      "supplyChainProcurementRnD": "TienTien Tanojo - Head of Packaging / Beverage Procurement Lead",
+      "commercial": "Marketing Director Beverage Division (Le Minerale / Teh Pucuk)",
+      "regulatory": "Head of Beverage Regulatory & Food Safety"
+    },
+    "packagingOpportunity": "Aseptic RTD bottle filling, shrink sleeve applicator retrofit",
+    "nextStep": "",
+    "status": "Prospect",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-34",
+    "no": 34,
+    "companyName": "PT CS2 Pola Sehat (Orang Tua Group)",
+    "industry": "Beverage",
+    "affiliationGroup": "OTG",
+    "officeLocation": "OT Building Lingkar Luar Barat, Cengkareng & Cikande Plant",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Hamid Hadinata (Managing Director OT Group)",
+      "supplyChainProcurementRnD": "Head of Supply Chain & Material Procurement (Beverage)",
+      "commercial": "Head of Marketing Beverage (Teh Gelas / Crystalline)",
+      "regulatory": "Head of Corporate Regulatory Affairs OT Group"
+    },
+    "packagingOpportunity": "Ready-to-drink tea & coffee bottle packing, wraparound case packer",
+    "nextStep": "",
+    "status": "Prospect",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-35",
+    "no": 35,
+    "companyName": "PT Sinar Sosro",
+    "industry": "Beverage",
+    "affiliationGroup": "Rekso Group",
+    "officeLocation": "Graha Sosro, Cakung, Jakarta Timur & Tambun Plant",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Sukowati Sosrodjojo (President Director / Group CEO)",
+      "supplyChainProcurementRnD": "Andi Wihardjo - GM / Procurement & Supply Chain Lead",
+      "commercial": "GM Marketing & Commercial Sinar Sosro",
+      "regulatory": "Regulatory Affairs, Halal Assurance & QA Manager"
+    },
+    "packagingOpportunity": "RGB / PET line upgrade, carton case packing & palletizing efficiency",
+    "nextStep": "Dwi to send email to Sosro",
+    "status": "Contacted",
+    "assignedPIC": "Dwi",
+    "progressNotes": [
+      {
+        "id": "note-35-1",
+        "text": "Initial pipeline action imported from Nov 2026 directory: Dwi to send email to Sosro",
+        "authorName": "Dwi",
+        "authorEmail": "dwi@valupak.co.id",
+        "createdAt": "2026-11-15T09:00:00.000Z"
+      }
+    ],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-36",
+    "no": 36,
+    "companyName": "PT Suntory Garuda Beverage",
+    "industry": "Beverage",
+    "affiliationGroup": "Garudafood",
+    "officeLocation": "South Quarter Tower Cilandak & Gunung Putri Plant",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Neeraj Goyal (President Director / CEO)",
+      "supplyChainProcurementRnD": "Arfan Malik - Packaging Manager",
+      "commercial": "Chief Marketing Officer / Head of Marketing Beverage",
+      "regulatory": "Quality Assurance & Regulatory Affairs Lead"
+    },
+    "packagingOpportunity": "Lightweight PET bottle blowing, high-speed multi-pack shrink bundler",
+    "nextStep": "",
+    "status": "Prospect",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-37",
+    "no": 37,
+    "companyName": "PT Tirta Investama (Danone Aqua)",
+    "industry": "Beverage",
+    "affiliationGroup": "Danone",
+    "officeLocation": "Cyber 2 Tower Rasuna Said & Citeureup / Subang Plants",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Laurent Boissier (President Director / Country Lead)",
+      "supplyChainProcurementRnD": "Dudi Amrullah - VIP Operation Director",
+      "commercial": "VP Marketing Danone Waters Indonesia",
+      "regulatory": "Director of Regulatory Affairs & Water Resources Stewardship"
+    },
+    "packagingOpportunity": "100% rPET preform sourcing, circular economy secondary packaging",
+    "nextStep": "",
+    "status": "Prospect",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-38",
+    "no": 38,
+    "companyName": "PT Coca-Cola Europacific Partners Indonesia",
+    "industry": "Beverage",
+    "affiliationGroup": "",
+    "officeLocation": "South Quarter (HQ) & Cibitung / Cikedokan Mega Plants",
+    "consultantTrack": "",
+    "packagingTrack": "Packaging",
+    "opportunityType": "Trading",
+    "contacts": {
+      "management": "Jorge Escudero (Managing Director Indonesia & PNG)",
+      "supplyChainProcurementRnD": "Riyan Alphonso - Packaging Lead / Procurement Director",
+      "commercial": "Director of Commercial & Customer Development",
+      "regulatory": "Public Affairs, Communications & Sustainability / Regulatory Affairs"
+    },
+    "packagingOpportunity": "Can line high-speed packaging, automated secondary cartoning",
+    "nextStep": "",
+    "status": "Contacted",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-39",
+    "no": 39,
+    "companyName": "PT Tang Mas (ABC President Indonesia)",
+    "industry": "Beverage",
+    "affiliationGroup": "President Group",
+    "officeLocation": "Plaza Kuningan & Karawang Plant",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Dwiatmoko Muji Rahardjo (President Director)",
+      "supplyChainProcurementRnD": "Muhammad Rafiq - R&D Manager",
+      "commercial": "Head of Marketing & Sales (Nu Tea / ABC)",
+      "regulatory": "Quality Assurance & Regulatory Affairs Manager"
+    },
+    "packagingOpportunity": "Aseptic beverage bottle filling line, carton case sealer",
+    "nextStep": "",
+    "status": "Prospect",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-40",
+    "no": 40,
+    "companyName": "PT Yakult Indonesia Persada",
+    "industry": "Beverage",
+    "affiliationGroup": "",
+    "officeLocation": "PP Plaza TB Simatupang & Sukabumi / Ngoro Mojokerto Plants",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Hiroshi Kawada (Presiden Direktur)",
+      "supplyChainProcurementRnD": "Director of Factory Operations & Material Procurement",
+      "commercial": "Director of Marketing & Sales Operations",
+      "regulatory": "Head of QA & Food Safety Regulation"
+    },
+    "packagingOpportunity": "Multi-pack shrink film wrapping, corrugated distribution tray audit",
+    "nextStep": "",
+    "status": "Prospect",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-41",
+    "no": 41,
+    "companyName": "PT Unilever Indonesia Tbk (Wall's Div)",
+    "industry": "Dairy / Ice Cream",
+    "affiliationGroup": "Magnum Ice Cream Company",
+    "officeLocation": "Cikarang Industrial Estate (Wall's Mega Factory)",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Benjie Yap (President Director)",
+      "supplyChainProcurementRnD": "Indrayanti Lubis - Factory Director",
+      "commercial": "Marketing Lead Ice Cream (Wall's / Magnum / Cornetto)",
+      "regulatory": "Regulatory Affairs Lead - Ice Cream Category"
+    },
+    "packagingOpportunity": "Cold chain ice cream carton insulation, flow-wrap line automation",
+    "nextStep": "",
+    "status": "Prospect",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-42",
+    "no": 42,
+    "companyName": "PT Campina Ice Cream Industry Tbk",
+    "industry": "Dairy / Ice Cream",
+    "affiliationGroup": "",
+    "officeLocation": "Jl. Rungkut Industri II No. 15–17, Surabaya",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Samudera Prawirawidjaja (Presiden Direktur)",
+      "supplyChainProcurementRnD": "Hendro Hadipranoto (Direktur Produksi & SC) / Purchasing Head",
+      "commercial": "Adji Andjono (Sales & Marketing Director)",
+      "regulatory": "Quality Assurance & Regulatory Compliance Manager"
+    },
+    "packagingOpportunity": "Ice cream tub & cone cartoning, temperature-resistant secondary box",
+    "nextStep": "",
+    "status": "Prospect",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-43",
+    "no": 43,
+    "companyName": "PT Greenfields Dairy Indonesia",
+    "industry": "Dairy / Ice Cream",
+    "affiliationGroup": "",
+    "officeLocation": "Cyber 2 Tower Kuningan & Palaan / Wlingi Plants (Malang/Blitar)",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Andre Rompis (Managing Director / CEO)",
+      "supplyChainProcurementRnD": "Head of Supply Chain & Packaging Development",
+      "commercial": "Fiona Anjani Foebe / Head of Marketing",
+      "regulatory": "Regulatory Affairs & Milk Quality Assurance Manager"
+    },
+    "packagingOpportunity": "Gable top & aseptic brick carton packing, shelf-ready packaging (SRP)",
+    "nextStep": "Pawan to connect with Akhil and Yoshi",
+    "status": "Contacted",
+    "assignedPIC": "Pawan",
+    "progressNotes": [
+      {
+        "id": "note-43-1",
+        "text": "Initial pipeline action imported from Nov 2026 directory: Pawan to connect with Akhil and Yoshi",
+        "authorName": "Pawan",
+        "authorEmail": "pawan@valupak.co.id",
+        "createdAt": "2026-11-15T09:00:00.000Z"
+      }
+    ],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Pawan",
+      "email": "pawan@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-44",
+    "no": 44,
+    "companyName": "PT Cisarua Mountain Dairy Tbk (Cimory)",
+    "industry": "Dairy / Ice Cream",
+    "affiliationGroup": "",
+    "officeLocation": "Rukan Taman Meruya (HQ) & Sentul / Pasuruan / Subang Plants",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Farell Sutantio (Direktur Utama / CEO)",
+      "supplyChainProcurementRnD": "Kholily - Head of Supply Chain / Procurement Lead",
+      "commercial": "Chief Marketing Officer Dairy & Consumer Foods",
+      "regulatory": "Quality Assurance & BPOM Regulatory Manager"
+    },
+    "packagingOpportunity": "Yogurt bottle pouch cartooning, automated corrugated tray erecting",
+    "nextStep": "",
+    "status": "Prospect",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-45",
+    "no": 45,
+    "companyName": "PT Yili Indonesia Dairy (Joyday)",
+    "industry": "Dairy / Ice Cream",
+    "affiliationGroup": "",
+    "officeLocation": "Greenland International Industrial Center (GIIC), Cikarang Pusat",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Yu Miao (President Director)",
+      "supplyChainProcurementRnD": "Procurement & Supply Chain Director",
+      "commercial": "Head of Commercial Marketing & Trade",
+      "regulatory": "Quality Control & Dairy Regulatory Compliance Lead"
+    },
+    "packagingOpportunity": "Ice cream stick packing, master case packing & blast freezer palletizing",
+    "nextStep": "",
+    "status": "Prospect",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-46",
+    "no": 46,
+    "companyName": "PT Aice Ice Cream Industry",
+    "industry": "Dairy / Ice Cream",
+    "affiliationGroup": "",
+    "officeLocation": "Kawasan Industri MM2100 & Mojokerto Mega Plant",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Jason Liu (CEO / Managing Director Aice Group)",
+      "supplyChainProcurementRnD": "Head of Supply Chain & Packaging Material Sourcing",
+      "commercial": "Sylvana Zhong (Senior Brand Manager / Commercial Lead)",
+      "regulatory": "Head of Quality Control & Food Compliance"
+    },
+    "packagingOpportunity": "High-capacity ice cream flow wrapping, cold storage packaging integrity",
+    "nextStep": "Low cost base",
+    "status": "Prospect",
+    "assignedPIC": "Unassigned",
+    "progressNotes": [
+      {
+        "id": "note-46-1",
+        "text": "Initial pipeline action imported from Nov 2026 directory: Low cost base",
+        "authorName": "Valupak Strategy Team",
+        "authorEmail": "strategy@valupak.co.id",
+        "createdAt": "2026-11-15T09:00:00.000Z"
+      }
+    ],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Dwi",
+      "email": "dwi@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-47",
+    "no": 47,
+    "companyName": "PT Frisian Flag Indonesia",
+    "industry": "Dairy / Ice Cream",
+    "affiliationGroup": "",
+    "officeLocation": "Jl. Raya Bogor KM 5 Ciracas & Cikarang New Hub",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Maurits Lalisang / Haresh Shenoy (Managing Director)",
+      "supplyChainProcurementRnD": "Rio Baud - Packaging Manager",
+      "commercial": "Marketing Director Specialized Nutrition & Dairy",
+      "regulatory": "Corporate Regulatory Affairs & Dairy Scientific Affairs Head"
+    },
+    "packagingOpportunity": "Condensed milk can secondary carton, UHT pouch & straw applicator",
+    "nextStep": "Pawan to connect with Raj",
+    "status": "Contacted",
+    "assignedPIC": "Pawan",
+    "progressNotes": [
+      {
+        "id": "note-47-1",
+        "text": "Initial pipeline action imported from Nov 2026 directory: Pawan to connect with Raj",
+        "authorName": "Pawan",
+        "authorEmail": "pawan@valupak.co.id",
+        "createdAt": "2026-11-15T09:00:00.000Z"
+      }
+    ],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Pawan",
+      "email": "pawan@valupak.co.id"
+    }
+  },
+  {
+    "id": "acc-48",
+    "no": 48,
+    "companyName": "PT Diamond Cold Storage (Diamond Food)",
+    "industry": "Dairy / Ice Cream",
+    "affiliationGroup": "Sukanda Djaja",
+    "officeLocation": "Kawasan Industri MM2100, Cikarang Barat, Bekasi",
+    "consultantTrack": "",
+    "packagingTrack": "",
+    "opportunityType": "Prospect",
+    "contacts": {
+      "management": "Norman Chen (President Director)",
+      "supplyChainProcurementRnD": "Director of Manufacturing & Materials Procurement",
+      "commercial": "Phillip Chen / Commercial Director Sukanda Djaja",
+      "regulatory": "Head of QA, Cold Chain Quality & Regulatory Affairs"
+    },
+    "packagingOpportunity": "Dairy & ice cream carton packaging line, corrugated case shipper design",
+    "nextStep": "Iwan will discuss with Danty regarding opportunity in Sukanda Djaja",
+    "status": "Contacted",
+    "assignedPIC": "Iwan",
+    "progressNotes": [
+      {
+        "id": "note-48-1",
+        "text": "Initial pipeline action imported from Nov 2026 directory: Iwan will discuss with Danty regarding opportunity in Sukanda Djaja",
+        "authorName": "Iwan",
+        "authorEmail": "iwan@valupak.co.id",
+        "createdAt": "2026-11-15T09:00:00.000Z"
+      }
+    ],
+    "updatedAt": "2026-11-28T08:30:00.000Z",
+    "updatedBy": {
+      "name": "Iwan",
+      "email": "iwan@valupak.co.id"
+    }
+  }
+]

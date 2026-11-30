@@ -1,0 +1,48 @@
+rules_version = '2';
+
+service firebase.storage {
+  match /b/{bucket}/o {
+
+    function isAuthenticated() {
+      return request.auth != null && request.auth.token.email != null;
+    }
+
+    // Optional strict Custom Claim check (enable after syncing claims via scripts/bootstrapAdmin.ts):
+    // function hasAuthorizedClaim() {
+    //   return isAuthenticated() && request.auth.token.active == true;
+    // }
+
+    function isUnder25MB() {
+      return request.resource.size < 25 * 1024 * 1024;
+    }
+
+    function isAllowedMimeType() {
+      return request.resource.contentType == 'application/pdf'
+        || request.resource.contentType == 'application/vnd.openxmlformats-officedocument.presentationml.presentation'
+        || request.resource.contentType == 'application/vnd.ms-powerpoint'
+        || request.resource.contentType == 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'
+        || request.resource.contentType == 'application/msword'
+        || request.resource.contentType == 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'
+        || request.resource.contentType == 'application/vnd.ms-excel'
+        || request.resource.contentType == 'image/png'
+        || request.resource.contentType == 'image/jpeg';
+    }
+
+    // Presentations, Proposals, Flyers & Technical Benchmarks
+    match /materials/{allPaths=**} {
+      allow read: if isAuthenticated();
+      allow write: if isAuthenticated() && isUnder25MB() && isAllowedMimeType();
+    }
+
+    // Solution Project Attachments
+    match /project-attachments/{allPaths=**} {
+      allow read: if isAuthenticated();
+      allow write: if isAuthenticated() && isUnder25MB() && isAllowedMimeType();
+    }
+
+    // Deny all other storage paths by default
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -1,0 +1,8 @@
+node_modules
+.next
+.env*.local
+serviceAccountKey.json
+*-firebase-adminsdk-*.json
+.DS_Store
+data
+scripts
