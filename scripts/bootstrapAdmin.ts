@@ -1,16 +1,14 @@
 /**
- * Initial Admin & Core Team Bootstrap Script (Phase 2 Security)
- * -------------------------------------------------------------
+ * Initial Admin & Authorized Team Bootstrap Script (Phase 2 Security)
+ * -------------------------------------------------------------------
  * Seeds the Firestore `authorized_users` collection (document ID = lowercase email)
- * with the initial administrator (`dwi.cahyo@valupak.id`) and core PT Valupak Reka Tama
- * team/advisor placeholders so first login works immediately without lockout.
+ * with the exact 5 authorized PT Valupak Reka Tama accounts.
  *
- * Also optionally syncs Firebase Auth Custom Claims (`{ role, active }`) for any user
- * who already exists in Firebase Auth (useful for strict Storage rules enforcement).
+ * Pass `--prune` to also remove any documents in `authorized_users` not in this list.
  *
  * Usage:
- *   1. Place `serviceAccountKey.json` in the project root (or set FIREBASE_ADMIN_* in `.env.local`).
- *   2. Run: npm run bootstrap:admin
+ *   npm run bootstrap:admin
+ *   npx tsx scripts/bootstrapAdmin.ts --prune
  */
 
 import * as fs from 'fs';
@@ -67,6 +65,13 @@ const PRIMARY_ADMIN_NAME =
 
 const INITIAL_WHITELIST: BootstrapMember[] = [
   {
+    email: 'danggoro18@gmail.com',
+    name: PRIMARY_ADMIN_NAME,
+    role: 'admin',
+    title: 'Managing Partner & Packaging Strategist',
+    active: true,
+  },
+  {
     email: PRIMARY_ADMIN_EMAIL,
     name: PRIMARY_ADMIN_NAME,
     role: 'admin',
@@ -74,45 +79,24 @@ const INITIAL_WHITELIST: BootstrapMember[] = [
     active: true,
   },
   {
-    email: 'danggoro18@gmail.com',
-    name: PRIMARY_ADMIN_NAME,
-    role: 'admin',
-    title: 'Managing Partner (Google Admin)',
-    active: true,
-  },
-  {
-    email: 'pawan@valupak.id',
-    name: 'Pawan Kumar',
+    email: 'setiawan@suwargo.com',
+    name: 'Setiawan Soewargono',
     role: 'advisor',
     title: 'Strategic Advisor',
     active: true,
   },
   {
-    email: 'iwan@valupak.id',
-    name: 'Iwan Setiawan',
+    email: 'hellopawanhere@gmail.com',
+    name: 'Pawan Sud',
     role: 'advisor',
     title: 'Strategic Advisor',
     active: true,
   },
   {
-    email: 'ayung@valupak.id',
-    name: 'Koh Ayung',
-    role: 'advisor',
-    title: 'Principal FMCG Advisor',
-    active: true,
-  },
-  {
-    email: 'rina@valupak.id',
-    name: 'Rina Kusuma',
+    email: 'arifiyansa@gmail.com',
+    name: 'Arifiyansa',
     role: 'member',
-    title: 'Packaging Sourcing Specialist',
-    active: true,
-  },
-  {
-    email: 'budi@valupak.id',
-    name: 'Budi Santoso',
-    role: 'member',
-    title: 'Technical Line Engineer',
+    title: 'Valupak Team',
     active: true,
   },
 ];
@@ -128,7 +112,6 @@ async function syncCustomClaimsIfRegistered(member: BootstrapMember) {
   } catch (err: unknown) {
     const code = (err as { code?: string })?.code;
     if (code === 'auth/user-not-found') {
-      // Expected for users who haven't logged in with Google/Email yet
       return;
     }
     console.warn(`  ↳ Could not sync custom claims for ${member.email}:`, code || err);
@@ -139,10 +122,23 @@ async function bootstrap() {
   initAdmin();
   const db = admin.firestore();
   const now = admin.firestore.Timestamp.now();
+  const shouldPrune = process.argv.includes('--prune');
 
-  console.log('Bootstrapping PT Valupak Reka Tama authorized_users whitelist...\n');
+  console.log('Syncing PT Valupak Reka Tama authorized_users whitelist (5 authorized accounts)...\n');
 
+  const allowedEmails = new Set(INITIAL_WHITELIST.map((m) => m.email.toLowerCase()));
   const batch = db.batch();
+
+  // Remove any accounts not in the 5-user whitelist when --prune is passed
+  if (shouldPrune) {
+    const allDocs = await db.collection('authorized_users').get();
+    for (const snap of allDocs.docs) {
+      if (!allowedEmails.has(snap.id.toLowerCase())) {
+        batch.delete(snap.ref);
+        console.log(`• Removing unauthorized/old user:   ${snap.id}`);
+      }
+    }
+  }
 
   for (const member of INITIAL_WHITELIST) {
     const normalizedEmail = member.email.toLowerCase();
@@ -161,7 +157,7 @@ async function bootstrap() {
         },
         { merge: true }
       );
-      console.log(`• Updating existing whitelist user: ${normalizedEmail} (${member.role})`);
+      console.log(`• Keeping/updating whitelist user:  ${normalizedEmail} (${member.name} — ${member.role})`);
     } else {
       batch.set(docRef, {
         email: normalizedEmail,
@@ -169,26 +165,28 @@ async function bootstrap() {
         role: member.role,
         title: member.title,
         active: member.active,
-        addedBy: normalizedEmail === PRIMARY_ADMIN_EMAIL ? 'bootstrap-script' : PRIMARY_ADMIN_EMAIL,
+        addedBy: 'danggoro18@gmail.com',
         createdAt: now,
         lastLoginAt: null,
       });
-      console.log(`• Creating whitelist user:          ${normalizedEmail} (${member.role})`);
+      console.log(`• Adding whitelist user:            ${normalizedEmail} (${member.name} — ${member.role})`);
     }
   }
 
   await batch.commit();
 
-  // Attempt optional Firebase Auth custom claims sync for any already-registered accounts
   for (const member of INITIAL_WHITELIST) {
     await syncCustomClaimsIfRegistered(member);
   }
 
+  const finalSnap = await db.collection('authorized_users').get();
   console.log(
-    `\nBootstrap complete! ${INITIAL_WHITELIST.length} authorized users ready in Firestore.`
+    `\nWhitelist sync complete! Active authorized_users in Firestore (${finalSnap.size}):`
   );
-  console.log(`Primary Admin: ${PRIMARY_ADMIN_EMAIL} (${PRIMARY_ADMIN_NAME})`);
-  console.log('Next step: deploy security rules via `firebase deploy --only firestore:rules,storage`');
+  finalSnap.docs.forEach((d) => {
+    const data = d.data();
+    console.log(`  - ${d.id} | ${data.name} | role=${data.role} | active=${data.active}`);
+  });
   process.exit(0);
 }
 

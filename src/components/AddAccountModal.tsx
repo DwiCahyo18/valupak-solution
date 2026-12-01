@@ -36,8 +36,8 @@ export function AddAccountModal({ open, onClose, onCreated }: AddAccountModalPro
     new Set([
       'Dwi',
       'Pawan',
-      'Iwan',
-      'Koh Ayung',
+      'Setiawan',
+      'Arifiyansa',
       ...authorizedUsers.map((u) => u.name.split(' ')[0]),
       'Unassigned',
     ])

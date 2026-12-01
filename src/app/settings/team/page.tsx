@@ -20,7 +20,7 @@ import { useAuth } from '@/context/AuthContext';
 import { USER_ROLES, UserRole } from '@/types';
 import { formatDateTime } from '@/lib/utils';
 
-const SOFT_SEAT_LIMIT = 10;
+const SOFT_SEAT_LIMIT = 5;
 
 const ROLE_BADGE: Record<UserRole, string> = {
   admin: 'bg-emerald-50 text-emerald-800 border-emerald-200',
@@ -155,7 +155,7 @@ function TeamAccessContent() {
                   {activeCount} / {SOFT_SEAT_LIMIT} active users
                 </div>
                 <div className="text-xs text-slate-500">
-                  Designed for 6–10 internal PT Valupak Reka Tama team members &amp; advisors
+                  Restricted strictly to 5 authorized PT Valupak Reka Tama accounts
                 </div>
               </div>
             </div>

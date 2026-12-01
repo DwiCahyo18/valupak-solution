@@ -171,7 +171,7 @@ function AuthenticatedShell({ children }: { children: React.ReactNode }) {
                 <span>Team Access</span>
               </span>
               <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-white/10 text-slate-200">
-                {activeSeatCount}/10
+                {activeSeatCount}/5
               </span>
             </Link>
           </div>

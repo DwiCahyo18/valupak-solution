@@ -87,8 +87,8 @@ export function AccountDetailDrawer({ accountId, onClose }: AccountDetailDrawerP
     new Set([
       'Dwi',
       'Pawan',
-      'Iwan',
-      'Koh Ayung',
+      'Setiawan',
+      'Arifiyansa',
       ...authorizedUsers.map((u) => u.name.split(' ')[0]),
       account.assignedPIC,
       'Unassigned',
