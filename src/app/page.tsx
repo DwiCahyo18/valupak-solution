@@ -143,7 +143,7 @@ function DashboardContent() {
             <ArrowRight className="h-3.5 w-3.5" />
           </Link>
           <Link
-            href="/materials"
+            href="/materials?section=packaging-costing"
             className="inline-flex items-center gap-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-2 text-xs font-semibold shadow-xs transition"
           >
             Packaging Data Repository

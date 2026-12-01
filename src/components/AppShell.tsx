@@ -2,12 +2,14 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
-import { usePathname, useRouter } from 'next/navigation';
+import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import {
   LayoutDashboard,
   Building2,
   Briefcase,
   FolderOpen,
+  Presentation,
+  TableProperties,
   ExternalLink,
   Sparkles,
   Users,
@@ -30,12 +32,81 @@ const NAV_ITEMS = [
   { href: '/', label: 'Dashboard', icon: LayoutDashboard },
   { href: '/accounts', label: 'Target Accounts', icon: Building2 },
   { href: '/projects', label: 'Solution Projects', icon: Briefcase },
-  { href: '/materials', label: 'Materials Library', icon: FolderOpen },
+];
+
+const MATERIALS_SECTIONS = [
+  {
+    href: '/materials?section=slides-proposals',
+    section: 'slides-proposals',
+    label: 'Slide and Proposal',
+    icon: Presentation,
+  },
+  {
+    href: '/materials?section=packaging-costing',
+    section: 'packaging-costing',
+    label: 'Product, Packaging Data and Costing',
+    icon: TableProperties,
+  },
 ];
 
 interface AppShellProps {
   children: React.ReactNode;
   requireAdmin?: boolean;
+}
+
+function MaterialsNavGroup({ onNavigate }: { onNavigate: () => void }) {
+  const pathname = usePathname();
+  const searchParams = useSearchParams();
+  const onMaterials = pathname.startsWith('/materials');
+  const currentSection = searchParams.get('section') || 'slides-proposals';
+
+  return (
+    <div className="pt-1 space-y-1">
+      <Link
+        href="/materials?section=slides-proposals"
+        onClick={onNavigate}
+        className={cn(
+          'flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium transition',
+          onMaterials
+            ? 'bg-emerald-500/15 text-emerald-300 border border-emerald-500/25 shadow-xs'
+            : 'text-slate-300 hover:bg-white/5 hover:text-white border border-transparent'
+        )}
+      >
+        <FolderOpen
+          className={cn('h-4 w-4 shrink-0', onMaterials ? 'text-emerald-400' : 'text-slate-400')}
+        />
+        <span>Materials Library</span>
+      </Link>
+
+      <div className="ml-4 pl-3 border-l border-white/10 space-y-1">
+        {MATERIALS_SECTIONS.map((sub) => {
+          const SubIcon = sub.icon;
+          const subActive = onMaterials && currentSection === sub.section;
+          return (
+            <Link
+              key={sub.section}
+              href={sub.href}
+              onClick={onNavigate}
+              className={cn(
+                'flex items-start gap-2.5 px-2.5 py-2 rounded-lg text-xs font-medium transition leading-snug',
+                subActive
+                  ? 'bg-white/10 text-emerald-300'
+                  : 'text-slate-400 hover:bg-white/5 hover:text-slate-100'
+              )}
+            >
+              <SubIcon
+                className={cn(
+                  'h-3.5 w-3.5 shrink-0 mt-0.5',
+                  subActive ? 'text-emerald-400' : 'text-slate-500'
+                )}
+              />
+              <span>{sub.label}</span>
+            </Link>
+          );
+        })}
+      </div>
+    </div>
+  );
 }
 
 function AuthenticatedShell({ children }: { children: React.ReactNode }) {
@@ -120,6 +191,11 @@ function AuthenticatedShell({ children }: { children: React.ReactNode }) {
             </Link>
           );
         })}
+
+        {/* Materials Library (2 Sections) */}
+        <React.Suspense fallback={null}>
+          <MaterialsNavGroup onNavigate={() => setMobileMenuOpen(false)} />
+        </React.Suspense>
 
         {/* External Launch Link to PakVantage.ID */}
         <div className="pt-3 mt-3 border-t border-white/10">
