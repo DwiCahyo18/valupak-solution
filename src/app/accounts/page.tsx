@@ -316,7 +316,6 @@ function AccountsDirectoryInner() {
                   <th className="px-4 py-3.5">Track</th>
                   <th className="px-4 py-3.5">Status</th>
                   <th className="px-4 py-3.5">PIC</th>
-                  <th className="px-4 py-3.5 min-w-[220px]">Packaging Opportunity</th>
                   <th className="px-4 py-3.5 min-w-[210px]">Next Step</th>
                   {GEMINI_ENABLED && <th className="px-4 py-3.5 text-right">AI</th>}
                 </tr>
@@ -370,11 +369,6 @@ function AccountsDirectoryInner() {
                         <Avatar name={acc.assignedPIC} size="xs" />
                         <span className="font-medium text-slate-700">{acc.assignedPIC}</span>
                       </div>
-                    </td>
-                    <td className="px-4 py-3.5 text-slate-600 max-w-xs">
-                      <p className="line-clamp-2 leading-relaxed">
-                        {acc.packagingOpportunity || '—'}
-                      </p>
                     </td>
                     <td className="px-4 py-3.5 max-w-xs">
                       {acc.nextStep ? (
